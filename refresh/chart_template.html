@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adaptations Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: a control row of two dropdowns over one horizontal stacked-bar chart, with a legend and an optional data table. */
+:root {
+  --surface: #fcfcfb;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #75746f;
+  --line: #e6e5e1;
+  --field: #f3f2ef;
+  --focus: #2a78d6;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100;
+  --s5: #e87ba4; --s6: #008300; --s7: #6250d6; --s8: #e34948;
+  --other: #9b9a94; --blank: #cfcec8;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #9a998f;
+    --line: #333330; --field: #242423; --focus: #3987e5;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
+    --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
+    --other: #77766f; --blank: #4a4945;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --ink-3: #9a998f;
+  --line: #333330; --field: #242423; --focus: #3987e5;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500;
+  --s5: #d55181; --s6: #0ca30c; --s7: #9085e9; --s8: #e66767;
+  --other: #77766f; --blank: #4a4945;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--surface); color: var(--ink);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+}
+main { max-width: 920px; margin: 0 auto; }
+h1 { font-family: var(--font-head); font-weight: 600; font-size: 1.7rem; letter-spacing: -0.01em; margin: 0 0 4px; text-wrap: balance; }
+.sub { color: var(--ink-2); margin: 0 0 22px; max-width: 62ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: flex-end; margin-bottom: 22px; }
+.ctl { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.ctl label, .ctl .lbl { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-2); font-weight: 600; }
+select {
+  font: inherit; color: var(--ink); background: var(--field);
+  border: 1px solid var(--line); border-radius: 8px; padding: 9px 34px 9px 12px; min-width: 210px; max-width: 100%;
+  appearance: none; -webkit-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink-2) 50%), linear-gradient(135deg, var(--ink-2) 50%, transparent 50%);
+  background-position: calc(100% - 17px) 55%, calc(100% - 12px) 55%; background-size: 5px 5px; background-repeat: no-repeat;
+}
+select:focus-visible, button:focus-visible, input:focus-visible, .seg:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.seg-group { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--field); }
+.seg-group label { text-transform: none; letter-spacing: 0; font-size: 0.9rem; font-weight: 500; color: var(--ink-2); padding: 9px 14px; cursor: pointer; }
+.seg-group input { position: absolute; opacity: 0; pointer-events: none; }
+.seg-group input:checked + span { color: var(--ink); }
+.seg-group label:has(input:checked) { background: var(--ink); color: var(--surface); }
+.seg-group label:has(input:checked) span { color: var(--surface); }
+.check { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--ink-2); padding-bottom: 9px; }
+.check input { width: 16px; height: 16px; accent-color: var(--ink); }
+h2 { font-family: var(--font-head); font-weight: 500; font-size: 1.1rem; margin: 0 0 2px; }
+.note { color: var(--ink-3); font-size: 0.85rem; margin: 0 0 14px; min-height: 1.3em; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 18px; padding: 0; list-style: none; font-size: 0.85rem; color: var(--ink-2); }
+.legend li { display: flex; align-items: center; gap: 7px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.plot { --lab: 150px; --gap: 12px; --totw: 48px; position: relative; padding-top: 24px; }
+.gridwrap { position: absolute; top: 0; bottom: 0; left: calc(var(--lab) + var(--gap)); right: var(--totw); pointer-events: none; }
+.tick { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line); }
+.tick span { position: absolute; top: 0; transform: translateX(-50%); font-size: 0.72rem; color: var(--ink-3); font-variant-numeric: tabular-nums; background: var(--surface); padding: 0 3px; }
+.tick:first-child span { transform: none; left: -1px; padding-left: 0; }
+.row { display: grid; grid-template-columns: var(--lab) 1fr; column-gap: var(--gap); align-items: center; min-height: 34px; }
+.lab { font-size: 0.88rem; text-align: right; overflow-wrap: anywhere; line-height: 1.25; }
+.track { position: relative; height: 22px; margin-right: var(--totw); }
+.bar { display: flex; gap: 2px; height: 22px; }
+.seg { min-width: 2px; background: var(--c); }
+.seg:last-child { border-radius: 0 4px 4px 0; }
+.seg:hover, .seg:focus-visible { filter: brightness(1.12); outline-offset: 1px; }
+.tot { position: absolute; top: 0; line-height: 22px; font-size: 0.8rem; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.empty { color: var(--ink-2); padding: 28px 0; }
+.tools { margin-top: 20px; display: flex; gap: 12px; align-items: center; }
+button.link { font: inherit; font-size: 0.88rem; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+.tablewrap { overflow-x: auto; margin-top: 14px; }
+table { border-collapse: collapse; font-size: 0.85rem; font-variant-numeric: tabular-nums; min-width: 100%; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--ink-2); font-weight: 600; }
+tfoot td, td.t { font-weight: 600; }
+.method { color: var(--ink-3); font-size: 0.82rem; margin-top: 26px; max-width: 70ch; }
+#tip { position: fixed; z-index: 20; pointer-events: none; background: var(--ink); color: var(--surface); border-radius: 8px; padding: 8px 11px; font-size: 0.82rem; line-height: 1.4; max-width: 240px; opacity: 0; transition: opacity .08s; }
+#tip b { font-weight: 600; display: block; }
+@media (max-width: 560px) {
+  .plot { --lab: 96px; --gap: 8px; --totw: 40px; }
+  select { min-width: 0; width: 100%; }
+  .ctl { flex: 1 1 100%; }
+  h1 { font-size: 1.4rem; }
+}
+@media (prefers-reduced-motion: reduce) { #tip { transition: none; } }
+</style>
+
+<main>
+  <h1>Adaptations Explorer</h1>
+  <p class="sub">Pick one field for the rows and another to split each bar by. The chart redraws as you change either dropdown.</p>
+
+  <div class="controls">
+    <div class="ctl"><label for="groupSel">Rows (group by)</label><select id="groupSel"></select></div>
+    <div class="ctl"><label for="splitSel">Bar colors (split by)</label><select id="splitSel"></select></div>
+    <div class="ctl">
+      <span class="lbl" id="modeLbl">Show</span>
+      <div class="seg-group" role="radiogroup" aria-labelledby="modeLbl">
+        <label><input type="radio" name="mode" value="count" checked><span>Count</span></label>
+        <label><input type="radio" name="mode" value="percent"><span>Percent</span></label>
+      </div>
+    </div>
+    <label class="check"><input type="checkbox" id="hideBlank" checked> Leave out blank values</label>
+  </div>
+
+  <h2 id="title"></h2>
+  <p class="note" id="note" aria-live="polite"></p>
+  <ul class="legend" id="legend"></ul>
+  <div id="plot" class="plot"></div>
+
+  <div class="tools"><button class="link" id="tableBtn" aria-expanded="false" aria-controls="tableWrap">Show data table</button></div>
+  <div class="tablewrap" id="tableWrap" hidden></div>
+
+  <p class="method">Source: the original DC Adapters spreadsheet (1,115 items). Ward is worked out from each item's map pin using DC's ward boundaries. Items without a pin, mostly digital ones, or pinned outside DC have no ward. Adaptation codes 1 to 10 are translated to their descriptions.</p>
+</main>
+<div id="tip" role="status"></div>
+
+<script>
+const FIELDS = [
+  { key: "ward", label: "Ward" },
+  { key: "adaptation", label: "Adaptation type" },
+  { key: "spaceType", label: "Space type" },
+  { key: "neighborhood", label: "Neighborhood" },
+  { key: "year", label: "Year" },
+  { key: "producerSubsystem", label: "Producer subsystem" }
+];
+const BLANK = new Set(["No ward (digital or outside DC)", "Not recorded", "Unknown"]);
+const MAX_ROWS = 15;
+let data = [], ranks = {};
+const $ = id => document.getElementById(id);
+const labelOf = k => FIELDS.find(f => f.key === k).label;
+
+data = __DATA__;
+init();
+
+function init() {
+  FIELDS.forEach(f => {
+    ranks[f.key] = rankValues(f.key);
+    ["groupSel", "splitSel"].forEach(id => { const o = document.createElement("option"); o.value = f.key; o.textContent = f.label; $(id).appendChild(o); });
+  });
+  $("groupSel").value = "ward"; $("splitSel").value = "adaptation";
+  $("groupSel").addEventListener("change", () => { if ($("groupSel").value === $("splitSel").value) $("splitSel").value = other($("groupSel").value); render(); });
+  $("splitSel").addEventListener("change", () => { if ($("groupSel").value === $("splitSel").value) $("groupSel").value = other($("splitSel").value); render(); });
+  document.querySelectorAll('input[name="mode"]').forEach(el => el.addEventListener("change", render));
+  $("hideBlank").addEventListener("change", render);
+  $("tableBtn").addEventListener("click", () => {
+    const open = $("tableWrap").hidden;
+    $("tableWrap").hidden = !open;
+    $("tableBtn").setAttribute("aria-expanded", String(open));
+    $("tableBtn").textContent = open ? "Hide data table" : "Show data table";
+  });
+  render();
+}
+function other(k) { return FIELDS.find(f => f.key !== k && f.key !== "neighborhood").key; }
+
+function rankValues(key) {
+  const c = new Map();
+  data.forEach(r => { const v = r[key]; if (!BLANK.has(v)) c.set(v, (c.get(v) || 0) + 1); });
+  return [...c.entries()].sort((a, b) => b[1] - a[1]).map(e => e[0]);
+}
+
+function niceStep(max) {
+  const raw = max / 4, p = Math.pow(10, Math.floor(Math.log10(raw)));
+  for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= raw) return m * p;
+  return 10 * p;
+}
+
+function render() {
+  const gk = $("groupSel").value, sk = $("splitSel").value;
+  const mode = document.querySelector('input[name="mode"]:checked').value;
+  const hide = $("hideBlank").checked;
+  const rows = data.filter(r => !(hide && (BLANK.has(r[gk]) || BLANK.has(r[sk]))));
+  const left = data.length - rows.length;
+
+  // Series: colors follow the value's overall rank in its field, so they stay put when filters change.
+  const rk = ranks[sk], cap = rk.length <= 8 ? 8 : 7;
+  const colorFor = {};
+  rk.slice(0, cap).forEach((v, i) => colorFor[v] = `var(--s${i + 1})`);
+  const seriesName = v => BLANK.has(v) ? (v === "Unknown" ? "Not recorded" : v) : (colorFor[v] ? v : "Other");
+
+  const map = new Map(), sTotals = new Map();
+  rows.forEach(r => {
+    const g = r[gk], s = seriesName(r[sk]);
+    if (!map.has(g)) map.set(g, new Map());
+    const m = map.get(g); m.set(s, (m.get(s) || 0) + 1);
+    sTotals.set(s, (sTotals.get(s) || 0) + 1);
+  });
+  const tot = g => { let t = 0; map.get(g).forEach(v => t += v); return t; };
+
+  let gs = [...map.keys()];
+  const isBlank = g => BLANK.has(g);
+  if (gk === "ward" || gk === "year") gs.sort((a, b) => (isBlank(a) - isBlank(b)) || a.localeCompare(b, undefined, { numeric: true }));
+  else gs.sort((a, b) => (isBlank(a) - isBlank(b)) || tot(b) - tot(a));
+  if (gs.length > MAX_ROWS) {
+    const rest = gs.slice(MAX_ROWS - 1), merged = new Map();
+    rest.forEach(g => map.get(g).forEach((v, s) => merged.set(s, (merged.get(s) || 0) + v)));
+    const name = `Other (${rest.length} more)`;
+    gs = gs.slice(0, MAX_ROWS - 1); gs.push(name); map.set(name, merged);
+  }
+
+  // Series order: ranked colors first, then Other, then blanks.
+  const order = [...rk.slice(0, cap), "Other", "Not recorded", "No ward (digital or outside DC)"].filter(s => sTotals.has(s));
+  const colorOf = s => colorFor[s] || (s === "Other" ? "var(--other)" : "var(--blank)");
+
+  $("title").textContent = `${labelOf(gk)} by ${labelOf(sk).toLowerCase()}`;
+  $("note").textContent = `${rows.length.toLocaleString()} of ${data.length.toLocaleString()} items shown` +
+    (left ? `. ${left.toLocaleString()} left out because a value is blank; untick the box to include them.` : ".");
+  const lg = $("legend"); lg.innerHTML = "";
+  order.forEach(s => { const li = document.createElement("li"), i = document.createElement("i"); i.style.background = colorOf(s); li.append(i, s); lg.appendChild(li); });
+
+  const plot = $("plot"); plot.innerHTML = "";
+  if (!rows.length) { plot.innerHTML = '<p class="empty">No items match these choices.</p>'; $("tableWrap").innerHTML = ""; return; }
+
+  const max = mode === "percent" ? 100 : Math.max(...gs.map(tot));
+  const step = mode === "percent" ? 25 : niceStep(max);
+  const axisMax = mode === "percent" ? 100 : Math.ceil(max / step) * step;
+  const gw = document.createElement("div"); gw.className = "gridwrap";
+  for (let v = 0; v <= axisMax + 1e-9; v += step) {
+    const t = document.createElement("div"); t.className = "tick"; t.style.left = (v / axisMax * 100) + "%";
+    const sp = document.createElement("span"); sp.textContent = mode === "percent" ? v + "%" : v; t.appendChild(sp); gw.appendChild(t);
+  }
+  plot.appendChild(gw);
+
+  gs.forEach(g => {
+    const m = map.get(g), t = tot(g);
+    const row = document.createElement("div"); row.className = "row";
+    const lab = document.createElement("div"); lab.className = "lab"; lab.textContent = g;
+    const track = document.createElement("div"); track.className = "track";
+    const bar = document.createElement("div"); bar.className = "bar";
+    const w = mode === "percent" ? 100 : t / axisMax * 100;
+    bar.style.width = w + "%";
+    order.forEach(s => {
+      const v = m.get(s); if (!v) return;
+      const seg = document.createElement("div"); seg.className = "seg"; seg.tabIndex = 0;
+      seg.style.setProperty("--c", colorOf(s)); seg.style.flex = `${v} 1 0`;
+      const pct = Math.round(v / t * 100);
+      seg.setAttribute("aria-label", `${g}, ${s}: ${v} items, ${pct}% of ${g}`);
+      seg.dataset.h = g + " · " + s; seg.dataset.b = `${v} item${v === 1 ? "" : "s"} · ${pct}% of this row`;
+      bar.appendChild(seg);
+    });
+    const tt = document.createElement("div"); tt.className = "tot"; tt.style.left = `calc(${w}% + 8px)`;
+    tt.textContent = mode === "percent" ? `n=${t}` : t;
+    track.append(bar, tt); row.append(lab, track); plot.appendChild(row);
+  });
+
+  buildTable(gs, map, order, tot, labelOf(gk));
+}
+
+function buildTable(gs, map, order, tot, rowLabel) {
+  const wrap = $("tableWrap");
+  const tbl = document.createElement("table");
+  const head = tbl.createTHead().insertRow();
+  [rowLabel, ...order, "Total"].forEach(h => { const th = document.createElement("th"); th.textContent = h; head.appendChild(th); });
+  const body = tbl.createTBody();
+  gs.forEach(g => {
+    const r = body.insertRow(); r.insertCell().textContent = g;
+    order.forEach(s => r.insertCell().textContent = map.get(g).get(s) || 0);
+    const c = r.insertCell(); c.className = "t"; c.textContent = tot(g);
+  });
+  wrap.innerHTML = ""; wrap.appendChild(tbl);
+}
+
+// Tooltip: pointer hover and keyboard focus on any bar segment.
+const tip = $("tip");
+function showTip(el, x, y) {
+  tip.innerHTML = ""; const b = document.createElement("b"); b.textContent = el.dataset.h;
+  tip.append(b, el.dataset.b); tip.style.opacity = 1;
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, x - w / 2)) + "px";
+  tip.style.top = (y - h - 12 < 8 ? y + 18 : y - h - 12) + "px";
+}
+const plotEl = $("plot");
+plotEl.addEventListener("pointermove", e => { const s = e.target.closest(".seg"); s ? showTip(s, e.clientX, e.clientY) : (tip.style.opacity = 0); });
+plotEl.addEventListener("pointerleave", () => tip.style.opacity = 0);
+plotEl.addEventListener("focusin", e => { const s = e.target.closest(".seg"); if (s) { const r = s.getBoundingClientRect(); showTip(s, r.left + r.width / 2, r.top); } });
+plotEl.addEventListener("focusout", () => tip.style.opacity = 0);
+</script>
+
+</html>
