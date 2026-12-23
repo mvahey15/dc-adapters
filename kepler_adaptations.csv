@@ -6,14 +6,14 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 5,Action Camp,2017-05-01,2017,38.917492,-77.023227,1,Partial flag,Public,Shaw,Activism,5936ec01e5b0540018aa6df9
 6,All Out DC,2019-07-01,2019,38.93057222,-77.02341389,1,Text added,Public,Columbia Heights,Activism,5d4c709269ae4b001a351083
 7,Be Kinder,2016-12-01,2016,38.925265,-77.052107,3,Translated into new mode,Public,Woodley Park,Activism,5935c44ac471c60019b1fc7e
-8,Black Lives Matter,,,38.93175556,-77.03891111,1,Alternate color/s,Private,Mt Pleasant,Activism,62e74fbc439b2c61a134a769
+8,Black Lives Matter,2025-03-21,2025,38.93175556,-77.03891111,1,Alternate color/s,Private,Mt Pleasant,Activism,62e74fbc439b2c61a134a769
 9,Black Lives Matter DC,2018-10-01,2018,,,,Text added,Digital,Digital,Activism,5c07daa020c50f001ae4122c
 10,Black Lives Matter Flag,2020-06-01,2020,38.91479,-77.03729,2,Text added,Public,Shaw,Activism,5ef3948f775896001a026238
 11,Black Medics Lives Matter,2020-06-01,2020,38.90043,-77.036003,2,Partial flag,Public,Downtown,Activism,5ef39273775896001a026236
 12,BLM DMV,2017-06-01,2017,,,,Star/s replaced,Digital,Digital,Activism,5936eda3e5b0540018aa6dfb
 13,BLM Xs Side Eye,2020-06-01,2020,38.89611944,-77.02160556,2,Star/s replaced,Public,Judiciary Square,Activism,5ef393b7775896001a026237
 14,BLM Xs Side Eye 2,2020-06-01,2020,38.906471,-77.037498,2,Star/s replaced,Public,Dupont Circle,Activism,5ef3959c775896001a026239
-15,Bowsers Bad Budget,,,38.93679444,-77.05922778,3,Incorporated into greater design,Public,Cleveland Park,Activism,6699b0a88f4d688f09091897
+15,Bowsers Bad Budget,2025-03-21,2025,38.93679444,-77.05922778,3,Incorporated into greater design,Public,Cleveland Park,Activism,6699b0a88f4d688f09091897
 16,Buy DC By DC,2016-05-01,2016,38.914631,-76.985541,5,Text added,Commercial,Ivy City,Activism,59120aa696f27400183c2924
 17,Cannadope DC,2017-11-01,2017,38.91826111,-77.04158889,1,Incorporated into greater design,Public,Adams Morgan,Activism,5a54d62983b58f001a1a87e8
 18,Capital Carts,2013-04-01,2013,38.9245767,-77.0374549,1,Text added,Public,Adams Morgan,Activism,576c2cbb22e5a742034c6770
@@ -37,7 +37,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 36,DC Voters for Animals,2020-04-01,2020,,,,Text added,Digital,Digital,Activism,5ef2772606ffba001a317f7e
 37,DCHomos,2018-04-01,2018,38.92290556,-77.04257222,1,Partial flag,Public,Adams Morgan,Activism,5b53b448e0a9dd0018ef197b
 38,DCode,2018-02-01,2018,38.90570556,-77.06997778,2,Partial flag,Liminal,Georgetown,Activism,5b33faf5c03b3800182e69b3
-39,Defund MPD,,,38.93476111,-77.058175,3,Spatially reconfigured,Public,Cleveland Park,Activism,62e74ad0439b2c61a134a764
+39,Defund MPD,2025-03-21,2025,38.93476111,-77.058175,3,Spatially reconfigured,Public,Cleveland Park,Activism,62e74ad0439b2c61a134a764
 40,Democrats Moving Forward,2018-06-01,2018,38.94212778,-77.06203333,3,Text added,Public,Cleveland Park,Activism,5b6a07de2c03f80018a154b1
 41,District Love (Neighbors 2),2017-04-01,2017,38.929012,-77.037668,1,Star/s replaced,Public,Mt Pleasant,Activism,5936ad95e5b0540018aa6dde
 42,District Ninja,2018-04-01,2018,,,,Incorporated into greater design,Digital,Digital,Activism,5b53b965e0a9dd0018ef1980
@@ -50,7 +50,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 50,Form-a-Palooza,2017-07-01,2017,38.923078,-77.04243,1,Star/s replaced,Public,Adams Morgan,Activism,5a4ea3caa703c50018f844c8
 51,Free DC,2017-09-01,2017,38.87680833,-77.017075,6,Spatially reconfigured,Public,Southwest/Waterfront,Activism,5a53ccc46675ad00189f4de7
 52,Free the District,2015-04-01,2015,38.911881,-77.03453,2,Incorporated into greater design,Public,Logan Circle,Activism,576c2cbb22e5a742034c6895
-53,FTP Distro,,,38.93963889,-77.06068333,3,Both replaced,Public,Cleveland Park,Activism,64c7fec16e86c04d05c444ff
+53,FTP Distro,2025-03-21,2025,38.93963889,-77.06068333,3,Both replaced,Public,Cleveland Park,Activism,64c7fec16e86c04d05c444ff
 54,Fuck Trump 2,2017-09-01,2017,38.91625556,-77.02236111,1,Text added,Public,Shaw,Activism,5a53b5526675ad00189f4de1
 55,Give Me a Vote,2015-10-01,2015,38.9056602,-77.028092,2,,Public,Logan Circle,Activism,576c2cbb22e5a742034c691e
 56,GiveBackDC,2014-11-01,2014,38.925061,-77.035838,1,Text added,Liminal,Columbia Heights,Activism,576c2cbb22e5a742034c68ce
@@ -67,7 +67,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 67,I heart bike lanes,2019-12-01,2019,38.93708,-77.089638,3,Text added,Liminal,Tenleytown,Activism,5eeba36cbeecf8001aa00c0c
 68,Love trumps card,2018-10-01,2018,38.93095278,-77.02805278,1,Star/s replaced,Commercial,Park View,Activism,5c07de6d20c50f001ae41230
 69,Love Your Block,2015-01-01,2015,38.915759,-77.024275,1,Text added,Public,Shaw,Activism,576c2cbb22e5a742034c687e
-70,Jane Roe Revolution,,,38.9089,-76.998375,5,Incorporated into greater design,Public,Union Market,Activism,62e74563439b2c61a134a760
+70,Jane Roe Revolution,2025-03-21,2025,38.9089,-76.998375,5,Incorporated into greater design,Public,Union Market,Activism,62e74563439b2c61a134a760
 71,Marijuana Legalization,2013-05-01,2013,38.9222858,-77.0422175,1,Star/s replaced,Commercial,Adams Morgan,Activism,576c2cbb22e5a742034c6779
 72,Martha's Table,2014-07-01,2014,38.918511,-77.0323254,1,Star/s replaced,Liminal,Shaw,Activism,576c2cbb22e5a742034c680d
 73,Minimum Wage Increase Today,2018-07-01,2018,,,,Text added,Digital,Digital,Activism,5b6a104e2c03f80018a154b8
@@ -130,7 +130,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 130,Washington Area Lawyers for the Arts,2018-06-01,2018,,,,Partial flag,Digital,Digital,Activism,5b6a02df2c03f80018a154ad
 131,Washington Humane Society,2013-06-01,2013,38.909318,-77.033494,2,Text added,Public,Logan Circle,Activism,576c2cbb22e5a742034c677d
 132,We All We Got,2018-03-01,2018,38.92935833,-77.03267778,1,Incorporated into greater design,Public,Columbia Heights,Activism,5b492a7581f93b001842e96b
-133,We Need Statehood,,,38.92026389,-77.07160278,3,Spatially reconfigured,Public,Glover Park,Activism,62cd874c95b649000202fb13
+133,We Need Statehood,2025-03-21,2025,38.92026389,-77.07160278,3,Spatially reconfigured,Public,Glover Park,Activism,62cd874c95b649000202fb13
 134,We the Dogs,2018-09-01,2018,38.92985556,-77.02816667,1,Partial flag,Commercial,Park View,Cultural Consumption,5c06e77820c50f001ae41222
 135,Whistleblower Aid,2017-09-01,2017,38.94400833,-77.06821389,3,Spatially reconfigured,Public,Cleveland Park,Activism,5a539ce16675ad00189f4ddc
 136,Woman Symbol Light Post,2020-06-01,2020,38.923459,-77.036077,1,Star/s replaced,Public,Columbia Heights,Activism,5ef391b7775896001a026235
@@ -199,7 +199,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 200,DC State Fair 1,2013-09-01,2013,,,,Text added,Digital,Digital,Cultural Consumption,576c2cbb22e5a742034c678c
 201,DC State Fair 2,2014-09-01,2014,38.9120219,-77.025191,6,Star/s replaced,Public,Logan Circle,Cultural Consumption,576c2cbb22e5a742034c683c
 202,DC State Fair 3,2014-09-01,2014,38.9120219,-77.025191,6,Star/s replaced,Public,Logan Circle,Cultural Consumption,576c2cbb22e5a742034c683d
-203,"DC Tasty ""Terps""",,,38.91840833,-77.04185556,1,Incorporated into greater design,Public,Adams Morgan,Cultural Consumption,62e74701439b2c61a134a761
+203,"DC Tasty ""Terps""",2025-03-21,2025,38.91840833,-77.04185556,1,Incorporated into greater design,Public,Adams Morgan,Cultural Consumption,62e74701439b2c61a134a761
 204,DC Trails Tour Stop,2017-04-01,2017,38.907199,-77.063554,2,Text added,Public,Georgetown,Cultural Consumption,5936b0b8e5b0540018aa6de1
 205,DC Vinyl Headz,2015-01-01,2015,38.917188,-77.026457,1,Incorporated into greater design,Commercial,Shaw,Cultural Consumption,576c2cbb22e5a742034c6880
 206,DC Wave,2013-06-01,2013,38.9196742,-77.0417028,1,Incorporated into greater design,Public,Adams Morgan,Cultural Consumption,576c2cbb22e5a742034c68bf
@@ -219,7 +219,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 220,District of Literature,2013-10-01,2013,,,,Incorporated into greater design,Digital,Digital,Cultural Consumption,576c2cbb22e5a742034c67a9
 221,District Sprints,2016-03-01,2016,38.929572,-77.02372,1,Incorporated into greater design,Commercial,Park View,Cultural Consumption,576c2cbb22e5a742034c6955
 222,District Ultras,2013-10-01,2013,38.9206519,-77.0398241,1,Star/s replaced,Public,Adams Morgan,Cultural Consumption,576c2cbb22e5a742034c67a0
-224,Dont Mute Your Talent,,,38.90611389,-77.07135833,2,Text added,Liminal,Georgetown,Cultural Consumption,6699af0f8f4d688f09091894
+224,Dont Mute Your Talent,2025-03-21,2025,38.90611389,-77.07135833,2,Text added,Liminal,Georgetown,Cultural Consumption,6699af0f8f4d688f09091894
 225,Dot Dash et al Poster,2017-06-01,2017,38.92295833,-77.04240556,1,Alternate color/s,Public,Adams Morgan,Cultural Consumption,594844852b59b50018ff225b
 226,Dr. Dubenstein,2014-01-01,2014,38.9169982,-77.0320505,2,Text added,Public,Shaw,Cultural Consumption,576c2cbb22e5a742034c67bc
 227,Dr. Sketchy's,2015-04-01,2015,38.91028,-77.048482,2,Star/s replaced,Commercial,Dupont Circle,Cultural Consumption,576c2cbb22e5a742034c68a4
@@ -258,7 +258,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 261,Lacrosse T Shirt,2015-08-01,2015,38.9337154,-77.0397901,1,Text added,Public,Mt Pleasant,Cultural Consumption,576c2cbb22e5a742034c6907
 262,LocallyDC Newsletter,2018-08-01,2018,38.93779,-77.033012,4,Partial flag,Commercial,Petworth,Cultural Consumption,5bca50c86e537d001ad9bdf3
 263,Louisville Hardcore,2013-09-01,2013,,,,Star/s replaced,Digital,Digital,Cultural Consumption,576c2cbb22e5a742034c678f
-264,Love DC Go-Go,,,38.90837222,-76.99838333,5,Text added,Public,NoMa,Cultural Consumption,62dac22cd5a7ea12753763b8
+264,Love DC Go-Go,2025-03-21,2025,38.90837222,-76.99838333,5,Text added,Public,NoMa,Cultural Consumption,62dac22cd5a7ea12753763b8
 265,Main Streets,2017-06-01,2017,38.929012,-77.037668,1,Text added,Public,Mt Pleasant,Cultural Consumption,5942a5e38e566600181d9c8f
 266,Making DC History Awards,2017-07-01,2017,,,,Text added,Digital,Digital,Cultural Consumption,5a4e96f5a703c50018f844c3
 267,Marcus,2015-04-01,2015,38.919023,-77.029031,1,Text added,Private,Shaw,Cultural Consumption,576c2cbb22e5a742034c6896
@@ -295,7 +295,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 298,Single DC,2014-03-01,2014,,,,Star/s replaced,Digital,Digital,Cultural Consumption,576c2cbb22e5a742034c67db
 299,Sitar Arts Center,2015-04-01,2015,38.9208949,-77.0391356,1,Addition to flag,Liminal,Adams Morgan,Cultural Consumption,576c2cbb22e5a742034c68a5
 300,Slizzards,2014-07-01,2014,38.9236186,-77.0357976,1,Star/s replaced,Public,Columbia Heights,Cultural Consumption,576c2cbb22e5a742034c680f
-301,Smith College Club of Washington,,,38.94056389,-77.06305,3,Incorporated into greater design,Private,Cleveland Park,Cultural Consumption,64c85eded4be27c3ef62b0b3
+301,Smith College Club of Washington,2025-03-21,2025,38.94056389,-77.06305,3,Incorporated into greater design,Private,Cleveland Park,Cultural Consumption,64c85eded4be27c3ef62b0b3
 302,Smut Slam DC,2018-10-01,2018,,,,Text added,Digital,Digital,Cultural Consumption,5c07db1920c50f001ae4122d
 303,Soja,2017-11-01,2017,38.94420556,-77.06348333,3,Bar/s replaced,Public,Tenleytown,Cultural Consumption,5a54f44b83b58f001a1a87f5
 304,Sonic Transducers,2013-07-01,2013,38.896732,-77.026567,2,Text added,Commercial,Penn Quarter,Cultural Consumption,576c2cbb22e5a742034c6785
@@ -333,19 +333,19 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 336,Andria Thomas for Shadow Senator,2018-06-01,2018,38.91673333,-77.03186111,1,Spatially reconfigured,Public,Shaw,Electoral Campaign,5b62ed29b54fa30019323f71
 337,Andy Shallal,2013-12-01,2013,38.9232357,-77.0364903,1,Text added,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c67b0
 338,Anita Bonds for Council,2018-06-01,2018,38.91670278,-77.03181389,1,Alternate color/s,Public,Shaw,Electoral Campaign,5b62ed98b54fa30019323f72
-339,Ben Bergmann,,,38.94063611,-77.06768056,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62dac897d5a7ea12753763ba
+339,Ben Bergmann,2025-03-21,2025,38.94063611,-77.06768056,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62dac897d5a7ea12753763ba
 340,Bill Starrels,2016-10-01,2016,38.90561,-77.071345,2,Partial flag,Public,Georgetown,Electoral Campaign,592f560ca2e8f30018c73afc
 341,Brandon Todd lawn sign,2015-04-01,2015,,,,Spatially reconfigured,Liminal,Unknown,Electoral Campaign,576c2cbb22e5a742034c6897
 342,Brandon Todd postcard,2015-02-01,2015,38.941749,-77.0238951,4,Spatially reconfigured,Commercial,Petworth,Electoral Campaign,576c2cbb22e5a742034c6886
 343,Brian Hart,2014-02-01,2014,38.9202108,-77.0408866,1,Partial flag,Public,Adams Morgan,Electoral Campaign,576c2cbb22e5a742034c67ca
-344,Brian Schwalb,,,38.94100278,-77.06186667,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62df782778a09d8ba2abaccd
+344,Brian Schwalb,2025-03-21,2025,38.94100278,-77.06186667,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62df782778a09d8ba2abaccd
 345,Bridget Schwartz,2023-08-15,2023,,,,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,6699abdd8f4d688f09091891
-346,Bruce Spiva,,,38.94098333,-77.06185833,3,Star/s replaced,Public,Cleveland Park,Electoral Campaign,62df78a678a09d8ba2abacce
+346,Bruce Spiva,2025-03-21,2025,38.94098333,-77.06185833,3,Star/s replaced,Public,Cleveland Park,Electoral Campaign,62df78a678a09d8ba2abacce
 347,Butler for Mayor 2018,2018-01-01,2018,38.94303611,-77.06278889,3,Text added,Public,Cleveland Park,Electoral Campaign,5b33f62ec03b3800182e69b1
 348,Calvin Gurley,2014-03-01,2014,38.9096202,-77.0495437,2,Addition to flag,Public,Dupont Circle,Electoral Campaign,576c2cbb22e5a742034c67d7
 349,Carol,2014-08-01,2014,38.917308,-77.029957,1,Text added,Public,Shaw,Electoral Campaign,576c2cbb22e5a742034c6821
 350,Catania,2014-09-01,2014,38.9307982,-77.0323345,1,Partial flag,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c6836
-351,Chander Jayaraman,,,,,,Incorporated into greater design,Public,Downtown,Electoral Campaign,62f322a7aab237122238c442
+351,Chander Jayaraman,2025-03-21,2025,,,,Incorporated into greater design,Public,Downtown,Electoral Campaign,62f322a7aab237122238c442
 352,Charles Allen,2014-03-01,2014,38.9096215,-77.0240083,2,Partial flag,Public,Shaw,Electoral Campaign,576c2cbb22e5a742034c67d8
 353,Dan Winston,2018-10-01,2018,38.91430278,-77.02812222,1,Partial flag,Commercial,Shaw,Electoral Campaign,5c07e11520c50f001ae41231
 354,Dan Winston 2,2018-10-01,2018,38.91420833,-77.02939722,1,Partial flag,Public,Logan Circle,Electoral Campaign,5c103abe7397aa001afdcef0
@@ -356,66 +356,66 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 359,Dwayne Toliver,2015-04-01,2015,,,,Text added,Liminal,Unknown,Electoral Campaign,576c2cbb22e5a742034c689b
 360,Ed Hanlon,2014-10-01,2014,38.9170219,-77.0345282,1,Partial flag,Public,Shaw,Electoral Campaign,576c2cbb22e5a742034c6845
 361,Elissa Silverman,2013-03-01,2013,38.924587,-77.035959,1,Partial flag,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c68c4
-362,Eric Goulet,,,38.94111944,-77.06190556,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62dacf16d5a7ea12753763bf
+362,Eric Goulet,2025-03-21,2025,38.94111944,-77.06190556,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62dacf16d5a7ea12753763bf
 363,Eric J. Jones,2014-08-01,2014,38.9148039,-77.01797,1,Text added,Public,Shaw,Electoral Campaign,576c2cbb22e5a742034c6826
 364,Eugene Puryear,2014-04-01,2014,38.9262666,-77.0369289,1,Spatially reconfigured,Public,Adams Morgan,Electoral Campaign,576c2cbb22e5a742034c67e0
 365,Faith Mayor,2014-04-01,2014,38.9146239,-77.0458044,1,Partial flag,Public,Dupont Circle,Electoral Campaign,576c2cbb22e5a742034c67f6
-366,Franklin Garcia,,,38.94568611,-77.06443889,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62f325caaab237122238c444
+366,Franklin Garcia,2025-03-21,2025,38.94568611,-77.06443889,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62f325caaab237122238c444
 367,Jack Evans,2013-10-01,2013,38.9189647,-77.0315628,1,Partial flag,Liminal,Shaw,Electoral Campaign,576c2cbb22e5a742034c679e
 368,Jagoda,2014-09-01,2014,38.9095077,-77.0319672,2,Text added,Public,Logan Circle,Electoral Campaign,576c2cbb22e5a742034c682b
-369,James Butler Mayor,,,38.94081944,-77.06171389,3,Text added,Public,Cleveland Park,Electoral Campaign,62dacb11d5a7ea12753763bc
+369,James Butler Mayor,2025-03-21,2025,38.94081944,-77.06171389,3,Text added,Public,Cleveland Park,Electoral Campaign,62dacb11d5a7ea12753763bc
 370,Jamie Sycamore,2018-08-01,2018,38.93021389,-77.03799444,1,Partial flag,Public,Mt Pleasant,Electoral Campaign,5bca4d016e537d001ad9bdee
 371,Janeese,2020-01-01,2020,38.93775278,-77.03292222,4,Text added,Commercial,Petworth,Electoral Campaign,5eebb17dbeecf8001aa00c13
 372,Jason Andrean,2018-08-01,2018,38.93351111,-77.03284444,1,Text added,Public,Columbia Heights,Electoral Campaign,5bca4fdd6e537d001ad9bdf2
-373,Jeanné Lewis,,,38.93568056,-77.05840278,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,62f32487aab237122238c443
+373,Jeanné Lewis,2025-03-21,2025,38.93568056,-77.05840278,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,62f32487aab237122238c443
 374,John Green,2014-09-01,2014,38.914415,-77.0315593,1,Incorporated into greater design,Public,Shaw,Electoral Campaign,576c2cbb22e5a742034c682e
 375,Juan Lopez,2014-10-01,2014,38.9236186,-77.0357976,1,Bar/s replaced,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c684d
-376,Karim Marshall,,,38.95330556,-77.08203056,3,Spatially reconfigured,Public,Tenleytown,Electoral Campaign,64c85ca6d4be27c3ef62b0b0
+376,Karim Marshall,2025-03-21,2025,38.95330556,-77.08203056,3,Spatially reconfigured,Public,Tenleytown,Electoral Campaign,64c85ca6d4be27c3ef62b0b0
 377,Kent Boese,2018-02-01,2018,38.92876111,-77.03749722,1,Partial flag,Liminal,Mt Pleasant,Electoral Campaign,5b33fe3fc03b3800182e69b6
 378,Kent Boese 2018,2018-03-01,2018,38.916275,-77.04167222,2,Partial flag,Public,Dupont Circle,Electoral Campaign,5b4927e681f93b001842e969
 379,Kim Ford for Congress,2018-06-01,2018,38.91671389,-77.03183611,1,Partial flag,Public,Shaw,Electoral Campaign,5b62ec3ab54fa30019323f6f
 380,Kinlow,2015-06-01,2015,38.896846,-77.015694,2,Partial flag,Public,Penn Quarter,Electoral Campaign,576c2cbb22e5a742034c68b2
 381,Kishan Putta,2014-10-01,2014,38.9254562,-77.037014,1,Partial flag,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c684e
 382,Kris Hammond,2014-09-01,2014,38.9261709,-77.033343,1,Text added,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c6829
-383,Krucoff,,,38.94325,-77.06291944,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62f31f7daab237122238c440
+383,Krucoff,2025-03-21,2025,38.94325,-77.06291944,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62f31f7daab237122238c440
 384,Lillian Perdomo,2014-09-01,2014,38.9265638,-77.0360499,1,Alternate color/s,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c682d
-385,Lisa Gore,,,38.94098333,-77.06183611,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,62df7a9e78a09d8ba2abaccf
+385,Lisa Gore,2025-03-21,2025,38.94098333,-77.06183611,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,62df7a9e78a09d8ba2abaccf
 386,Lisa Hunter,2018-06-01,2018,38.89994444,-76.99805556,6,Partial flag,Public,Near Northeast,Electoral Campaign,5b6a0b092c03f80018a154b5
 387,Lucky Barbieri,2018-10-01,2018,38.91110556,-77.04479167,2,Incorporated into greater design,Public,Dupont Circle,Electoral Campaign,5c128085b39d1e001af74bfd
-388,Marcus Goodwin,,,38.94307778,-77.06954167,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62f3267eaab237122238c445
-389,Mario Cristaldo,,,38.94079722,-77.06153889,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62ec7a5549661c1ad53cf32d
-390,Martín,,,,,,Incorporated into greater design,Public,Logan Circle,Electoral Campaign,62e896ab4f78a066863198ed
+388,Marcus Goodwin,2025-03-21,2025,38.94307778,-77.06954167,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62f3267eaab237122238c445
+389,Mario Cristaldo,2025-03-21,2025,38.94079722,-77.06153889,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62ec7a5549661c1ad53cf32d
+390,Martín,2025-03-21,2025,,,,Incorporated into greater design,Public,Logan Circle,Electoral Campaign,62e896ab4f78a066863198ed
 391,Mary Cheh,2018-09-01,2018,38.94303056,-77.06352222,3,Partial flag,Public,Cleveland Park,Electoral Campaign,5c0719c220c50f001ae41225
 393,Matthew Frumin,2013-02-01,2013,38.922652,-77.040452,1,Spatially reconfigured,Liminal,Adams Morgan,Electoral Campaign,576c2cbb22e5a742034c6757
 394,Michael D. Brown,2014-10-01,2014,38.9286674,-77.0364561,1,Text added,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c6844
-395,Monica,,,38.94466111,-77.06387222,3,Text added,Public,Cleveland Park,Electoral Campaign,62ec85b449661c1ad53cf334
+395,Monica,2025-03-21,2025,38.94466111,-77.06387222,3,Text added,Public,Cleveland Park,Electoral Campaign,62ec85b449661c1ad53cf334
 396,Muriel Bowser,2022-05-16,2022,,,,Spatially reconfigured,Digital,,Electoral Campaign,62dacd95d5a7ea12753763be
-397,Nate Fleming,,,38.94098611,-77.06185833,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62df77ca78a09d8ba2abaccc
-398,Oye Owolewa,,,38.94245556,-77.062675,3,Text added,Public,Cleveland Park,Electoral Campaign,62ec7c4249661c1ad53cf32f
+397,Nate Fleming,2025-03-21,2025,38.94098611,-77.06185833,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62df77ca78a09d8ba2abaccc
+398,Oye Owolewa,2025-03-21,2025,38.94245556,-77.062675,3,Text added,Public,Cleveland Park,Electoral Campaign,62ec7c4249661c1ad53cf32f
 399,Paul Karrer,2016-10-01,2016,38.928463,-77.037516,1,Text added,Commercial,Mt Pleasant,Electoral Campaign,59302fdb9155d20018aa537e
 400,Paul Strauss,2014-02-01,2014,38.9133367,-77.0319269,2,Spatially reconfigured,Public,Dupont Circle,Electoral Campaign,576c2cbb22e5a742034c67c9
 401,Petar,2018-08-01,2018,38.93749167,-77.07191389,3,Text added,Public,McLean Gardens,Electoral Campaign,5bca4ee96e537d001ad9bdf1
 402,Pete Ross,2014-03-01,2014,38.9095025,-77.0322778,2,Text added,Public,Logan Circle,Electoral Campaign,576c2cbb22e5a742034c67d3
-403,Phil  Thomas,,,38.94098611,-77.06185833,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62df776978a09d8ba2abaccb
+403,Phil  Thomas,2025-03-21,2025,38.94098611,-77.06185833,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62df776978a09d8ba2abaccb
 404,Phil Mendelson,2018-03-01,2018,38.91100278,-77.04360278,2,Partial flag,Public,Dupont Circle,Electoral Campaign,5b46afca2bccbc0018a9fb31
 405,Phil Mendelson for Chairman,2018-06-01,2018,38.91671667,-77.03184444,1,Spatially reconfigured,Public,Shaw,Electoral Campaign,5b62ecbcb54fa30019323f70
 406,Racine,2014-09-01,2014,38.9307982,-77.0323345,1,Partial flag,Public,Columbia Heights,Electoral Campaign,576c2cbb22e5a742034c6837
 407,Renee Bowser,2015-04-01,2015,,,,Partial flag,Liminal,Unknown,Electoral Campaign,576c2cbb22e5a742034c6898
 408,Reta Lewis,2014-01-01,2014,38.9229602,-77.0421409,1,Partial flag,Public,Adams Morgan,Electoral Campaign,576c2cbb22e5a742034c68bb
-409,Rick Murphree and Eric Rogers,,,,,,Spatially reconfigured,Public,Brookland,Electoral Campaign,62e892234f78a066863198e9
+409,Rick Murphree and Eric Rogers,2025-03-21,2025,,,,Spatially reconfigured,Public,Brookland,Electoral Campaign,62e892234f78a066863198e9
 410,Robert White,2014-10-01,2014,38.9025208,-77.0218457,6,Incorporated into greater design,Public,Mt Vernon Square,Electoral Campaign,576c2cbb22e5a742034c6852
-411,Robert White,,,38.94083333,-77.06169167,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62e0bccdfad68c3237324ada
+411,Robert White,2025-03-21,2025,38.94083333,-77.06169167,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62e0bccdfad68c3237324ada
 412,Ron Austin,2015-04-01,2015,38.91391,-77.043007,2,Spatially reconfigured,Public,Dupont Circle,Electoral Campaign,576c2cbb22e5a742034c6966
 413,Sinners,2014-10-01,2014,38.9138593,-77.0397497,2,Spatially reconfigured,Public,Dupont Circle,Electoral Campaign,576c2cbb22e5a742034c6846
-414,Sohaer Rizvi Syed,,,38.93664167,-77.05912778,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62ec7ef249661c1ad53cf331
+414,Sohaer Rizvi Syed,2025-03-21,2025,38.93664167,-77.05912778,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62ec7ef249661c1ad53cf331
 415,Stracuzzi,2014-09-01,2014,38.910637,-77.045323,2,Alternate color/s,Public,Dupont Circle,Electoral Campaign,576c2cbb22e5a742034c6832
 416,Stuart Karaffa,2018-10-01,2018,38.92780556,-77.03682778,1,Alternate color/s,Public,Mt Pleasant,Electoral Campaign,5c07da3620c50f001ae4122b
-417,Tammy Gordon,,,38.93363611,-77.05776944,3,Star/s replaced,Public,Cleveland Park,Electoral Campaign,64c85e0dd4be27c3ef62b0b2
+417,Tammy Gordon,2025-03-21,2025,38.93363611,-77.05776944,3,Star/s replaced,Public,Cleveland Park,Electoral Campaign,64c85e0dd4be27c3ef62b0b2
 418,The Rent is Too Darn High,2014-04-01,2014,38.9171259,-77.0413518,1,Text added,Liminal,Adams Morgan,Electoral Campaign,576c2cbb22e5a742034c67e2
-419,Trish Berman,,,38.93831944,-77.06252222,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,62ec7b8049661c1ad53cf32e
+419,Trish Berman,2025-03-21,2025,38.93831944,-77.06252222,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,62ec7b8049661c1ad53cf32e
 420,Vincent Orange,2014-01-01,2014,38.9261824,-77.0370152,1,Partial flag,Public,Mt Pleasant,Electoral Campaign,576c2cbb22e5a742034c67bd
-421,Vincent Orange,,,38.94321389,-77.06306389,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62f32003aab237122238c441
-422,Vote Ryan Jones,,,38.94081389,-77.06174444,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62dac9a6d5a7ea12753763bb
+421,Vincent Orange,2025-03-21,2025,38.94321389,-77.06306389,3,Bar/s replaced,Public,Cleveland Park,Electoral Campaign,62f32003aab237122238c441
+422,Vote Ryan Jones,2025-03-21,2025,38.94081389,-77.06174444,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,62dac9a6d5a7ea12753763bb
 423,Adams Morgan Bike Racks,2013-02-01,2013,38.9222858,-77.0422175,1,Text added,Public,Adams Morgan,Municipalish,576c2cbb22e5a742034c675a
 424,ALL CAPS,2018-05-01,2018,,,,Star/s replaced,Digital,Digital,Municipalish,5b61f25dd10fd800181ba6e9
 425,Apology,2014-10-01,2014,38.924587,-77.035959,1,,Private,Columbia Heights,Municipalish,576c2cbb22e5a742034c6857
@@ -558,7 +558,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 562,Boundary Stone Late Night Special,2015-02-01,2015,38.9153476,-77.0127643,5,Partial flag,Commercial,Bloomingdale,Shop Local,576c2cbb22e5a742034c688b
 563,Brainfood Homegrown,2016-11-01,2016,38.908594,-76.997369,5,Text added,Commercial,Ivy City,Shop Local,5935921cb2df1d00188e6972
 564,Braven,2018-07-01,2018,38.93189167,-77.02355833,1,Star/s replaced,Commercial,Park View,Shop Local,5b6a156a2c03f80018a154bd
-565,Bread Furst bathroom art,,,38.94747222,-77.06587222,3,Star/s replaced,Commercial,Cleveland Park,Shop Local,64c9573d2f32698a8310ecad
+565,Bread Furst bathroom art,2025-03-21,2025,38.94747222,-77.06587222,3,Star/s replaced,Commercial,Cleveland Park,Shop Local,64c9573d2f32698a8310ecad
 566,Brookland's Finest Decoration,2016-04-01,2016,38.929405,-76.991024,5,Spatially reconfigured,Commercial,Brookland,Shop Local,576c2cbb22e5a742034c696a
 567,Brookland's Finest Staff,2016-04-01,2016,38.929405,-76.991024,5,Incorporated into greater design,Commercial,Brookland,Shop Local,576c2cbb22e5a742034c6967
 568,Bucket List,2017-11-01,2017,38.90763056,-77.04251111,2,Partial flag,Commercial,Dupont Circle,Shop Local,5a54f5fd83b58f001a1a87f7
@@ -603,7 +603,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 608,DC as Fuck,2014-12-01,2014,38.916154,-77.041448,2,Incorporated into greater design,Public,Dupont Circle,Shop Local,576c2cbb22e5a742034c6863
 609,DC Brau,2013-02-01,2013,38.9003766,-76.988072,6,Incorporated into greater design,Public,Trinidad,Shop Local,576c2cbb22e5a742034c674e
 610,DC Brau Mural,2013-02-01,2013,38.9296431,-76.9601673,5,Incorporated into greater design,Commercial,Woodridge,Shop Local,576c2cbb22e5a742034c675d
-611,DC Breakfast,,,38.91,-77.06462222,2,Both replaced,Commercial,Adams Morgan,Shop Local,62ec844349661c1ad53cf333
+611,DC Breakfast,2025-03-21,2025,38.91,-77.06462222,2,Both replaced,Commercial,Adams Morgan,Shop Local,62ec844349661c1ad53cf333
 612,DC Credit Union,2018-07-01,2018,38.92826111,-77.03716944,1,Spatially reconfigured,Public,Mt Pleasant,Shop Local,5b6a12b62c03f80018a154b9
 613,DC Empanadas,2013-02-01,2013,38.9086077,-76.9973795,5,Text added,Commercial,Ivy City,Shop Local,576c2cbb22e5a742034c6751
 614,DC Family Wizards Tshirt,2018-04-01,2018,38.86229722,-77.06108056,,Text added,Commercial,"Arlington, VA",Shop Local,5b6047fc88e2da001838b01a
@@ -646,7 +646,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 652,District of Crunch,2015-12-01,2015,38.907671,-77.071575,2,Partial flag,Liminal,Georgetown,Shop Local,576c2cbb22e5a742034c693e
 653,District Pilates,2016-07-01,2016,38.90742,-77.024163,2,Partial flag,Public,Logan Circle,Shop Local,592eccaca2e8f30018c73af1
 654,District Taco,2015-02-01,2015,,,,Partial flag,Digital,Digital,Shop Local,576c2cbb22e5a742034c6881
-655,District Tattoo Company,,,38.90891389,-76.99922222,5,Incorporated into greater design,Liminal,Ivy City,Shop Local,64c85bcbd4be27c3ef62b0af
+655,District Tattoo Company,2025-03-21,2025,38.90891389,-76.99922222,5,Incorporated into greater design,Liminal,Ivy City,Shop Local,64c85bcbd4be27c3ef62b0af
 656,District Tea Lodge,2014-03-01,2014,38.9011673,-77.0444887,2,Partial flag,Commercial,Golden Triangle,Shop Local,576c2cbb22e5a742034c67d5
 657,District Transplants,2014-07-01,2014,,,,Star/s replaced,Digital,Digital,Shop Local,576c2cbb22e5a742034c6815
 658,District Vape H St,2015-07-01,2015,38.9004369,-76.996595,6,Text added,Commercial,Near Northeast,Shop Local,576c2cbb22e5a742034c68ff
@@ -674,7 +674,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 680,Etsy 1,2013-09-01,2013,,,,Text added,Digital,Digital,Shop Local,576c2cbb22e5a742034c678e
 681,Etsy 2,2013-09-01,2013,,,,Text added,Digital,Digital,Shop Local,576c2cbb22e5a742034c678d
 682,Federal City Brothers,2019-05-01,2019,38.92965,-77.04871389,3,Partial flag,Public,Woodley Park,Shop Local,5d4c3fda69ae4b001a35106b
-683,Festive DC Flag Button,,,,,,Both replaced,Digital,,Shop Local,62e892984f78a066863198ea
+683,Festive DC Flag Button,2025-03-21,2025,,,,Both replaced,Digital,,Shop Local,62e892984f78a066863198ea
 684,Fit 360 DC,2014-08-01,2014,38.9275168,-77.036896,1,Spatially reconfigured,Commercial,Mt Pleasant,Shop Local,576c2cbb22e5a742034c6823
 685,Floor Mat,2016-03-01,2016,38.92162,-77.043897,1,Spatially reconfigured,Commercial,Adams Morgan,Shop Local,576c2cbb22e5a742034c695b
 686,Flora,2020-05-01,2020,,,,Incorporated into greater design,Digital,Digital,Shop Local,5ef38125775896001a02622d
@@ -738,7 +738,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 744,Native Foods tip jar,2015-06-01,2015,38.9052695,-77.0413343,2,Bar/s replaced,Commercial,Golden Triangle,Shop Local,576c2cbb22e5a742034c68ba
 745,Nats with TV,2014-08-01,2014,38.8728795,-77.0074445,6,Text added,Commercial,Near Southeast,Shop Local,576c2cbb22e5a742034c681e
 746,Navy Yard mug,2018-06-01,2018,38.87368889,-77.00078611,6,Text added,Liminal,Near Southeast,Shop Local,5b6a04ea2c03f80018a154af
-747,NEAR Delivery,,,,,,,Public,Columbia Heights,Shop Local,64c95a492f32698a8310ecaf
+747,NEAR Delivery,2025-03-21,2025,,,,,Public,Columbia Heights,Shop Local,64c95a492f32698a8310ecaf
 748,Noah at Red Derby,2014-06-01,2014,38.937728,-77.033092,4,Star/s replaced,Commercial,Petworth,Shop Local,576c2cbb22e5a742034c6807
 749,Notebook,2017-08-01,2017,38.91215,-77.03195833,2,Alternate color/s,Commercial,Shaw,Shop Local,5a4fdf02beef190019b2caca
 750,Ocopa cocktail,2015-05-01,2015,38.900447,-76.987325,6,Alternate color/s,Commercial,Trinidad,Shop Local,576c2cbb22e5a742034c68b0
@@ -754,7 +754,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 760,Penn Social 2,2014-12-01,2014,,,,Spatially reconfigured,Commercial,Penn Quarter,Shop Local,576c2cbb22e5a742034c6862
 761,Pinz-N-Needlez Tattooz,2016-03-01,2016,38.921749,-77.035021,1,Alternate color/s,Public,Columbia Heights,Shop Local,576c2cbb22e5a742034c6961
 762,Pleasant Pops,2013-12-01,2013,38.9175319,-77.0408803,1,Text added,Commercial,Adams Morgan,Shop Local,576c2cbb22e5a742034c67b4
-763,Pleasant Pops,,,38.91758333,-77.04062778,1,Spatially reconfigured,Commercial,Adams Morgan,Shop Local,62d9f63af94f7b425fd7dbc7
+763,Pleasant Pops,2025-03-21,2025,38.91758333,-77.04062778,1,Spatially reconfigured,Commercial,Adams Morgan,Shop Local,62d9f63af94f7b425fd7dbc7
 764,Pleasant Pops Chalkboard,2017-05-01,2017,38.917481,-77.040869,1,Star/s replaced,Commercial,Adams Morgan,Shop Local,5936e961e5b0540018aa6df6
 765,Pleasant Pops Chalkboard,2015-02-01,2015,38.917543,-77.04093,1,Star/s replaced,Commercial,Adams Morgan,Shop Local,576c2cbb22e5a742034c688c
 766,Pleasant Pops Hat,2017-05-01,2017,38.917481,-77.040869,1,Text added,Commercial,Adams Morgan,Shop Local,5936e9c9e5b0540018aa6df7
@@ -782,7 +782,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 788,Rum DMV,2019-06-01,2019,,,,Text added,Digital,Digital,Shop Local,5d4c493969ae4b001a351073
 789,Salt and Sundry,2013-02-01,2013,38.9086077,-76.9973795,5,Star/s replaced,Commercial,Ivy City,Shop Local,576c2cbb22e5a742034c674d
 790,Salt and Sundry 2,2014-08-01,2014,38.9086077,-76.9973795,5,Alternate color/s,Commercial,Ivy City,Shop Local,576c2cbb22e5a742034c681c
-791,Sap Happy,,,38.940625,-77.06317222,3,Incorporated into greater design,Public,Shaw,Shop Local,62e890aa4f78a066863198e8
+791,Sap Happy,2025-03-21,2025,38.940625,-77.06317222,3,Incorporated into greater design,Public,Shaw,Shop Local,62e890aa4f78a066863198e8
 792,Share Space,2016-09-01,2016,38.918354,-77.031608,1,Incorporated into greater design,Public,Shaw,Shop Local,592ee4d3a2e8f30018c73af9
 793,Share Space 2,2017-08-01,2017,38.91855278,-77.03177778,1,Spatially reconfigured,Public,Shaw,Shop Local,5a4fe2cbbeef190019b2cacc
 794,Shop Small mural,2014-07-01,2014,38.877797,-76.994462,6,Spatially reconfigured,Liminal,Eastern Market,Shop Local,576c2cbb22e5a742034c6814
@@ -821,7 +821,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 827,Taylor Gourmet,2016-04-01,2016,38.907671,-77.071575,2,Incorporated into greater design,Liminal,Georgetown,Shop Local,576c2cbb22e5a742034c6969
 828,The 201 Bar 1,2016-06-01,2016,38.899386,-77.013682,6,Spatially reconfigured,Public,Stanton Park,Shop Local,592dbd7462eea10018c30d53
 829,The 201 Bar 2,2016-06-01,2016,38.899386,-77.013682,6,Spatially reconfigured,Public,Stanton Park,Shop Local,592dbdfd62eea10018c30d54
-830,The Blaguard,,,38.91719722,-77.041625,1,Alternate color/s,Commercial,Adams Morgan,Shop Local,62dacd09d5a7ea12753763bd
+830,The Blaguard,2025-03-21,2025,38.91719722,-77.041625,1,Alternate color/s,Commercial,Adams Morgan,Shop Local,62dacd09d5a7ea12753763bd
 831,the caprese broodje,2016-07-01,2016,38.906424,-77.072226,2,Star/s replaced,Liminal,Georgetown,Shop Local,592ec971a2e8f30018c73af0
 832,The Card Bureau,2019-12-01,2019,38.90809167,-77.04402222,2,Incorporated into greater design,Commercial,Dupont Circle,Shop Local,5e00d47ffc068a001a1167dc
 833,The Coffee Bar 1,2013-02-01,2013,38.9143259,-77.028286,1,Bar/s replaced,Commercial,Shaw,Shop Local,576c2cbb22e5a742034c674a
@@ -841,14 +841,14 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 849,The Pug,2015-11-01,2015,38.900388,-76.9890313,6,Partial flag,Commercial,Trinidad,Shop Local,576c2cbb22e5a742034c692c
 850,The Tradition (DC Brau),2014-05-01,2014,,,,Addition to flag,Private,Columbia Heights,Shop Local,576c2cbb22e5a742034c67fb
 851,The Yards,2014-08-01,2014,38.8743618,-77.0015851,6,Alternate color/s,Public,Near Southeast,Municipalish,576c2cbb22e5a742034c6824
-852,Tight Five Pub,,,38.92246111,-77.04290833,1,Text added,Commercial,Adams Morgan,Shop Local,6699ae348f4d688f09091892
+852,Tight Five Pub,2025-03-21,2025,38.92246111,-77.04290833,1,Text added,Commercial,Adams Morgan,Shop Local,6699ae348f4d688f09091892
 853,Tote bag,2018-11-01,2018,38.89735278,-77.02204167,2,Alternate color/s,Public,Chinatown,Shop Local,5c1286eeb39d1e001af74c01
 854,Trader Joe's,2014-04-01,2014,38.9161252,-77.0322923,2,Both replaced,Commercial,Shaw,Shop Local,576c2cbb22e5a742034c67e7
 855,Treble Clef,2016-11-01,2016,38.910797,-77.045482,2,Spatially reconfigured,Public,Dupont Circle,Shop Local,592db53862eea10018c30d51
 856,Trinity Washington University,2015-12-01,2015,38.92758,-77.00312,5,Partial flag,Public,Edgewood,Shop Local,576c2cbb22e5a742034c6941
 857,Tyber Bierhaus,2017-09-01,2017,38.98515278,-77.09534444,,Incorporated into greater design,Public,"Bethesda, MD",Shop Local,5a511b9ee22080001877abf2
 858,ultrafresh,2017-06-01,2017,38.967491,-77.012626,4,Text added,Commercial,Lamond Riggs,Shop Local,5a00c05c01862e0018e5777f
-859,Uncle Chip's Cookies,,,,,,Incorporated into greater design,Commercial,Truxton Circle,Shop Local,62f3ee5d4b5fb26713624031
+859,Uncle Chip's Cookies,2025-03-21,2025,,,,Incorporated into greater design,Commercial,Truxton Circle,Shop Local,62f3ee5d4b5fb26713624031
 860,Union Drinkery,2017-05-01,2017,38.930518,-77.02376,1,Incorporated into greater design,Commercial,Petworth,Shop Local,5936dce2e5b0540018aa6def
 861,Union Kitchen Food Incubator,2015-07-01,2015,38.8971781,-77.0022825,6,Incorporated into greater design,Commercial,Near Northeast,Shop Local,576c2cbb22e5a742034c6901
 862,Union Market Vending Machine,2016-01-01,2016,38.908608,-76.99738,5,Partial flag,Commercial,Ivy City,Shop Local,576c2cbb22e5a742034c6946
@@ -880,7 +880,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 888,Yoga Heights,2017-05-01,2017,38.933404,-77.024329,1,Incorporated into greater design,Public,Petworth,Shop Local,5936e161e5b0540018aa6df1
 889,Yoga with Adri,2017-06-01,2017,38.929012,-76.99738,5,Spatially reconfigured,Public,Ivy City,Shop Local,594308308e566600181d9c92
 890,Zeba's,2013-07-01,2013,38.9322279,-77.0324325,1,Translated into new mode,Commercial,Columbia Heights,Shop Local,576c2cbb22e5a742034c6786
-891,51,,,38.93756944,-77.01899722,4,Text added,Public,Petworth,Street Art/Graffiti,62e2c53c226a529ca8c06398
+891,51,2025-03-21,2025,38.93756944,-77.01899722,4,Text added,Public,Petworth,Street Art/Graffiti,62e2c53c226a529ca8c06398
 892,"""Dash"" Graffiti",2014-06-01,2014,38.9299362,-77.0279377,1,Text added,Commercial,Park View,Street Art/Graffiti,576c2cbb22e5a742034c67fd
 893,(I made this one),2017-06-01,2017,37.546508,-77.45346,,Text added,Liminal,"Richmond, VA",Street Art/Graffiti,5936ed09e5b0540018aa6dfa
 894,*DC* Wall Graffiti,2014-04-01,2014,38.922755,-77.074971,3,Text added,Liminal,Glover Park,Street Art/Graffiti,576c2cbb22e5a742034c67e8
@@ -890,15 +890,15 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 898,1967-2014,2014-12-01,2014,38.9117657,-77.0347549,2,Star/s replaced,Public,Dupont Circle,Street Art/Graffiti,576c2cbb22e5a742034c68dd
 899,47 graf,2014-09-01,2014,38.918875,-77.032978,1,Star/s replaced,Public,Shaw,Street Art/Graffiti,576c2cbb22e5a742034c682c
 900,A and D blackout,2019-11-01,2019,38.90769167,-77.02443611,2,Bar/s replaced,Commercial,Logan Circle,Street Art/Graffiti,5e00d34cfc068a001a1167da
-901,Acre,,,38.95323056,-77.08201667,3,Partial flag,Public,Tenleytown,Street Art/Graffiti,64c85d00d4be27c3ef62b0b1
+901,Acre,2025-03-21,2025,38.95323056,-77.08201667,3,Partial flag,Public,Tenleytown,Street Art/Graffiti,64c85d00d4be27c3ef62b0b1
 902,AdMo Alley Tag,2017-11-01,2017,38.92209722,-77.04294722,1,Alternate color/s,Public,Adams Morgan,Street Art/Graffiti,5a54d49983b58f001a1a87e7
 903,Adventures of a Growing Girl,2016-06-01,2016,38.92405,-77.031276,1,Text added,Public,Columbia Heights,Street Art/Graffiti,592df37f62eea10018c30d58
 904,Alley Graf,2017-10-01,2017,38.920749,-77.042214,1,Alternate color/s,Public,Adams Morgan,Street Art/Graffiti,5a53d5756675ad00189f4ded
 905,Alley Painting,2014-09-01,2014,38.939956,-77.024659,4,Translated into new mode,Liminal,Petworth,Street Art/Graffiti,576c2cbb22e5a742034c683b
 906,Almost abstract,2019-07-01,2019,38.91713333,-77.03253889,1,Star/s replaced,Public,Shaw,Street Art/Graffiti,5d4c6e1c69ae4b001a35107f
-907,Amanda Gorman Flag Mural,,,38.91155278,-77.03844444,2,Incorporated into greater design,Public,Dupont Circle,Street Art/Graffiti,62e74e61439b2c61a134a768
+907,Amanda Gorman Flag Mural,2025-03-21,2025,38.91155278,-77.03844444,2,Incorporated into greater design,Public,Dupont Circle,Street Art/Graffiti,62e74e61439b2c61a134a768
 908,Aniekan Face Paint,2016-09-01,2016,38.916784,-77.031134,1,Spatially reconfigured,Commercial,Shaw,Street Art/Graffiti,592edf83a2e8f30018c73af6
-909,Aniekan Udofia Mural with Stars,,,,,,Incorporated into greater design,Public,Adams Morgan,Street Art/Graffiti,62e899e14f78a066863198ee
+909,Aniekan Udofia Mural with Stars,2025-03-21,2025,,,,Incorporated into greater design,Public,Adams Morgan,Street Art/Graffiti,62e899e14f78a066863198ee
 910,Aperture Laboratories,2013-04-01,2013,38.8980972,-77.030295,2,Star/s replaced,Public,Penn Quarter,Street Art/Graffiti,576c2cbb22e5a742034c676f
 911,Arabic sticker,2015-02-01,2015,38.916794,-77.031602,1,Text added,Public,Shaw,Street Art/Graffiti,576c2cbb22e5a742034c688d
 912,Art B.L.O.C.,2021-11-15,2021,38.9167979,-77.0349421,2,Bar/s replaced,Private,Sixteenth Street Heights,Street Art/Graffiti,62e7432f439b2c61a134a75e
@@ -909,15 +909,15 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 917,Bar bathroom graf 3,2019-02-01,2019,38.93048056,-77.02361389,1,Text added,Commercial,Park View,Street Art/Graffiti,5ceed13b0740b7001afc9fc9
 918,Barely Visible Sidewalk Scratching,2018-05-01,2018,38.93556944,-77.05875278,3,Translated into new mode,Public,Cleveland Park,Street Art/Graffiti,5b6055fc88e2da001838b01f
 919,Bathroom Graf,2017-01-01,2017,38.92234722,-77.04241944,1,Star/s replaced,Commercial,Adams Morgan,Street Art/Graffiti,5a5500f383b58f001a1a8803
-920,Be Kind,,,38.95476111,-77.07461667,3,Spatially reconfigured,Public,Forest Hills,Street Art/Graffiti,62e7485d439b2c61a134a762
-921,Be Kind,,,38.95476111,-77.07461667,3,Text added,Public,Chevy Chase,Street Art/Graffiti,62e74c2c439b2c61a134a766
+920,Be Kind,2025-03-21,2025,38.95476111,-77.07461667,3,Spatially reconfigured,Public,Forest Hills,Street Art/Graffiti,62e7485d439b2c61a134a762
+921,Be Kind,2025-03-21,2025,38.95476111,-77.07461667,3,Text added,Public,Chevy Chase,Street Art/Graffiti,62e74c2c439b2c61a134a766
 922,Bike Sticker 1,2014-10-01,2014,38.9220369,-77.0421529,1,Bar/s replaced,Public,Adams Morgan,Street Art/Graffiti,576c2cbb22e5a742034c684b
 923,Bike Sticker 2,2014-10-01,2014,38.9220369,-77.0421529,1,Text added,Public,Adams Morgan,Street Art/Graffiti,576c2cbb22e5a742034c684c
 924,Bike top tube,2015-01-01,2015,38.909291,-77.033443,2,Addition to flag,Public,Logan Circle,Street Art/Graffiti,576c2cbb22e5a742034c6871
 925,Black and White Character,2018-10-01,2018,38.94352222,-77.06278889,3,Partial flag,Public,Cleveland Park,Street Art/Graffiti,5c103bad7397aa001afdcef1
 926,Black Broadway,2014-11-01,2014,38.916738,-77.028655,1,Alternate color/s,Public,Shaw,Street Art/Graffiti,576c2cbb22e5a742034c68cc
 927,Black Chevron Sticker,2013-04-01,2013,38.8975383,-77.048111,2,Spatially reconfigured,Public,Foggy Bottom,Street Art/Graffiti,576c2cbb22e5a742034c6771
-928,BLM,,,38.92000278,-77.04181667,1,Star/s replaced,Public,Adams Morgan,Street Art/Graffiti,62e895d04f78a066863198ec
+928,BLM,2025-03-21,2025,38.92000278,-77.04181667,1,Star/s replaced,Public,Adams Morgan,Street Art/Graffiti,62e895d04f78a066863198ec
 929,Call Box,2019-09-01,2019,38.90203,-77.03804,2,Partial flag,Public,Downtown,Street Art/Graffiti,5dfbb031ff84eb001aa70759
 930,Camo Sticker,2017-09-01,2017,38.90798889,-77.06642778,2,Alternate color/s,Public,Georgetown,Street Art/Graffiti,5a50eefae22080001877abee
 931,Cant mute DC,2020-02-01,2020,38.93951389,-77.02494722,4,Text added,Public,Petworth,Street Art/Graffiti,5eebb9c2beecf8001aa00c1d
@@ -930,7 +930,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 938,Color Flag graf,2021-11-14,2021,,,,Alternate color/s,Private,Sixteenth Street Heights,Street Art/Graffiti,62e3659fc0910516439e76ea
 939,Columbia Station chevron,2015-01-01,2015,38.920399,-77.041615,1,Bar/s replaced,Public,Adams Morgan,Street Art/Graffiti,576c2cbb22e5a742034c687f
 940,Construction Fence,2020-02-01,2020,38.93855,-77.02456667,4,Star/s replaced,Public,Petworth,Street Art/Graffiti,5eebb83bbeecf8001aa00c1b
-941,Construction site tag,,,38.94807778,-77.07932222,3,Partial flag,Commercial,Tenleytown,Street Art/Graffiti,64c85a55d4be27c3ef62b0ae
+941,Construction site tag,2025-03-21,2025,38.94807778,-77.07932222,3,Partial flag,Commercial,Tenleytown,Street Art/Graffiti,64c85a55d4be27c3ef62b0ae
 942,Corinth #?,2015-12-01,2015,38.920141,-77.041102,1,Incorporated into greater design,Liminal,Adams Morgan,Street Art/Graffiti,576c2cbb22e5a742034c6944
 943,Corinth #?2,2015-12-01,2015,38.920141,-77.041102,1,,Liminal,Adams Morgan,Street Art/Graffiti,576c2cbb22e5a742034c6950
 944,Coronavirus,2020-06-01,2020,38.93062,-77.05443,3,Star/s replaced,Public,Woodley Park,Street Art/Graffiti,5ef38df5775896001a026233
@@ -939,8 +939,8 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 947,DC Breeders Association,2016-09-01,2016,38.916167,-77.032184,2,Partial flag,Public,Shaw,Street Art/Graffiti,592eda0ca2e8f30018c73af5
 948,DC doesn't suck,2019-07-01,2019,38.93778611,-77.03314167,4,Text added,Commercial,Petworth,Street Art/Graffiti,5d4c69ed69ae4b001a35107a
 949,DC Family,2018-09-01,2018,38.93008889,-77.02797778,1,Star/s replaced,Commercial,Park View,Street Art/Graffiti,5c06e66e20c50f001ae41220
-950,DC Flag graf,,,38.93448333,-77.05742778,3,Spatially reconfigured,Public,Cleveland Park,Street Art/Graffiti,62e894e24f78a066863198eb
-951,DC Flag Spray Paint,,,38.94278333,-77.02511667,4,Bar/s replaced,Public,Petworth,Street Art/Graffiti,62f32754aab237122238c446
+950,DC Flag graf,2025-03-21,2025,38.93448333,-77.05742778,3,Spatially reconfigured,Public,Cleveland Park,Street Art/Graffiti,62e894e24f78a066863198eb
+951,DC Flag Spray Paint,2025-03-21,2025,38.94278333,-77.02511667,4,Bar/s replaced,Public,Petworth,Street Art/Graffiti,62f32754aab237122238c446
 952,DC is Dead,2018-09-01,2018,38.93001944,-77.02793056,1,Translated into new mode,Commercial,Park View,Street Art/Graffiti,5c06e5c320c50f001ae4121f
 953,DC Love,2020-05-01,2020,38.904463,-77.022284,2,Text added,Public,Mt Vernon Square,Street Art/Graffiti,5ef38509775896001a026230
 954,DC Reynolds 2,2013-10-01,2013,38.9348703,-77.0243991,1,Alternate color/s,Commercial,Petworth,Street Art/Graffiti,576c2cbb22e5a742034c679f
@@ -974,12 +974,12 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 983,Fence Rail Graf,2017-07-01,2017,38.914025,-77.06684167,2,Star/s replaced,Public,Georgetown,Street Art/Graffiti,5a4e9e31a703c50018f844c5
 984,Flag Dinosaur,2015-09-01,2015,38.921233,-77.041859,1,Spatially reconfigured,Public,Adams Morgan,Street Art/Graffiti,576c2cbb22e5a742034c690b
 985,FLAH AND HALF,2019-07-01,2019,38.91693056,-77.02464167,1,Alternate color/s,Public,Shaw,Street Art/Graffiti,5d4c6edc69ae4b001a351080
-986,Flashing,,,38.93962222,-77.06068333,3,Both replaced,Public,Cleveland Park,Street Art/Graffiti,64c7fe266e86c04d05c444fe
-987,Frederick Douglass Flag Mural,,,38.91040556,-77.04335,2,Incorporated into greater design,Public,Dupont Circle,Street Art/Graffiti,62e74d85439b2c61a134a767
+986,Flashing,2025-03-21,2025,38.93962222,-77.06068333,3,Both replaced,Public,Cleveland Park,Street Art/Graffiti,64c7fe266e86c04d05c444fe
+987,Frederick Douglass Flag Mural,2025-03-21,2025,38.91040556,-77.04335,2,Incorporated into greater design,Public,Dupont Circle,Street Art/Graffiti,62e74d85439b2c61a134a767
 988,Free DC,2020-06-27,2020,38.9465,-77.033,4,Bar/s replaced,Public,Sixteenth Street Heights,Street Art/Graffiti,630d40e0245e9913509ea23a
 989,Fuck Trump,2016-12-01,2016,38.91729,-77.030423,1,Text added,Public,Shaw,Street Art/Graffiti,5935c603c471c60019b1fc7f
 990,Fuck You Cat,2017-06-01,2017,38.90717222,-77.04991111,2,Star/s replaced,Public,West End,Street Art/Graffiti,5a01c3ad2168c70018fee946
-991,Garbage Can Grafitti,,,38.94149444,-77.06195833,3,Incorporated into greater design,Public,Cleveland Park,Street Art/Graffiti,6699afc08f4d688f09091895
+991,Garbage Can Grafitti,2025-03-21,2025,38.94149444,-77.06195833,3,Incorporated into greater design,Public,Cleveland Park,Street Art/Graffiti,6699afc08f4d688f09091895
 992,George W Skateboard,2017-09-01,2017,38.92020278,-77.04096111,1,Partial flag,Public,Adams Morgan,Street Art/Graffiti,5a4ffeb1beef190019b2cadb
 993,Girard Door Graffiti,2016-01-01,2016,38.925165,-77.035051,1,Star/s replaced,Public,Columbia Heights,Street Art/Graffiti,576c2cbb22e5a742034c6947
 994,Girl's head,2015-07-01,2015,38.9169882,-77.0330856,2,,Public,Shaw,Street Art/Graffiti,576c2cbb22e5a742034c6904
@@ -1009,14 +1009,14 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1020,Looking Glass Bathroom 3,2019-06-01,2019,38.93837222,-77.01994444,4,Star/s replaced,Commercial,Petworth,Street Art/Graffiti,5d4c412169ae4b001a35106c
 1021,Looking Glass Mirror 2,2020-01-01,2020,38.93503889,-77.02436111,1,Star/s replaced,Commercial,Petworth,Street Art/Graffiti,5eebad29beecf8001aa00c11
 1022,Lookingglass Mirror,2020-01-01,2020,38.93506111,-77.02431389,1,Alternate color/s,Commercial,Petworth,Street Art/Graffiti,5eeba9b4beecf8001aa00c10
-1023,Main Streets DC,,,,,,Text added,Public,Sixteenth Street Heights,Municipalish,62e366c2c0910516439e76eb
+1023,Main Streets DC,2025-03-21,2025,,,,Text added,Public,Sixteenth Street Heights,Municipalish,62e366c2c0910516439e76eb
 1025,Meth Lab,2013-10-01,2013,38.9072267,-77.0240041,2,Text added,Public,Shaw,Street Art/Graffiti,576c2cbb22e5a742034c67ab
 1026,Metro Transit Crew,2015-09-01,2015,38.9338411,-76.9945431,5,Incorporated into greater design,Public,Brookland,Street Art/Graffiti,576c2cbb22e5a742034c6916
 1027,Nellies duckies,2019-07-01,2019,38.917075,-77.02459722,1,Addition to flag,Public,Shaw,Street Art/Graffiti,5d4c6fe869ae4b001a351082
 1028,Odd Man Out,2016-04-01,2016,38.927705,-77.034001,1,Text added,Public,Columbia Heights,Street Art/Graffiti,576c2cbb22e5a742034c696b
 1029,One Star Garage Door,2017-11-01,2017,38.90012222,-76.98910556,6,Partial flag,Public,Trinidad,Street Art/Graffiti,5a54edc583b58f001a1a87f0
 1030,Partial Sticker,2018-09-01,2018,38.91688611,-77.04114444,2,Alternate color/s,Public,Adams Morgan,Street Art/Graffiti,5c071da520c50f001ae41228
-1031,Pavs,,,38.91705278,-77.02351389,1,Incorporated into greater design,Public,Shaw,Street Art/Graffiti,6699b0478f4d688f09091896
+1031,Pavs,2025-03-21,2025,38.91705278,-77.02351389,1,Incorporated into greater design,Public,Shaw,Street Art/Graffiti,6699b0478f4d688f09091896
 1032,Pencil Poster,2016-10-01,2016,38.928886,-77.032435,1,Star/s replaced,Public,Columbia Heights,Street Art/Graffiti,59302e639155d20018aa537d
 1033,Priority Mail Girl,2015-01-01,2015,38.930578,-77.032452,1,Star/s replaced,Public,Columbia Heights,Street Art/Graffiti,576c2cbb22e5a742034c6872
 1034,Priority Mail Girl 2,2015-01-01,2015,38.937728,-77.033092,4,,Public,Petworth,Street Art/Graffiti,576c2cbb22e5a742034c6875
@@ -1029,11 +1029,11 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1041,Residential Gate,2015-11-01,2015,38.882928,-77.003186,6,Translated into new mode,Liminal,Capitol Hill,Street Art/Graffiti,576c2cbb22e5a742034c6937
 1042,Ribbon Sticker,2016-08-01,2016,38.900388,-76.989031,6,Partial flag,Commercial,Trinidad,Street Art/Graffiti,592ed718a2e8f30018c73af3
 1043,RIP Nip,2019-07-01,2019,38.91812222,-77.02423056,1,Incorporated into greater design,Public,Shaw,Street Art/Graffiti,5d4c693769ae4b001a351079
-1044,Roadblock Flag Adaption,,,38.9217,-77.04232778,1,Star/s replaced,Public,Adams Morgan,Street Art/Graffiti,62ec82ae49661c1ad53cf332
+1044,Roadblock Flag Adaption,2025-03-21,2025,38.9217,-77.04232778,1,Star/s replaced,Public,Adams Morgan,Street Art/Graffiti,62ec82ae49661c1ad53cf332
 1045,Robot Griffin III,2015-11-01,2015,38.930931,-77.027759,1,Partial flag,Public,Park View,Street Art/Graffiti,576c2cbb22e5a742034c693d
 1046,Rude Boy 1,2013-12-01,2013,38.9050649,-77.0678205,2,Incorporated into greater design,Public,Georgetown,Street Art/Graffiti,576c2cbb22e5a742034c67b7
 1047,Rude Boy 2,2014-06-01,2014,38.9058748,-77.0659035,2,Incorporated into greater design,Liminal,Georgetown,Street Art/Graffiti,576c2cbb22e5a742034c67ff
-1048,Rumsey Aquatic Center,,,38.88673056,-76.99675,6,Incorporated into greater design,Public,Capitol Hill,Street Art/Graffiti,64c85fd9d4be27c3ef62b0b4
+1048,Rumsey Aquatic Center,2025-03-21,2025,38.88673056,-76.99675,6,Incorporated into greater design,Public,Capitol Hill,Street Art/Graffiti,64c85fd9d4be27c3ef62b0b4
 1049,Segmented Flag with hands,2016-06-01,2016,38.924236,-77.041003,1,Spatially reconfigured,Public,Adams Morgan,Street Art/Graffiti,592dbff562eea10018c30d55
 1050,Shaw Racing Team,2014-01-01,2014,38.9054311,-77.0242068,2,Alternate color/s,Public,Mt Vernon Square,Street Art/Graffiti,576c2cbb22e5a742034c67c3
 1051,Sherman garbage can 1,2015-06-01,2015,38.924749,-77.02535,1,Incorporated into greater design,Public,Columbia Heights,Street Art/Graffiti,576c2cbb22e5a742034c68e2
@@ -1047,7 +1047,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1059,Skimp,2016-05-01,2016,38.919018,-77.032358,1,Star/s replaced,Public,Shaw,Street Art/Graffiti,591201ff96f27400183c291e
 1060,Solus,2019-04-01,2019,38.93483056,-77.02416944,1,Spatially reconfigured,Commercial,Petworth,Street Art/Graffiti,5ceedd070740b7001afc9fd7
 1061,Some All,2020-02-01,2020,38.93005833,-77.02790833,1,Text added,Commercial,Park View,Street Art/Graffiti,5eebbbc3beecf8001aa00c20
-1062,Somos Washington DC,,,38.93711111,-77.03301944,1,Text added,Public,Columbia Heights,Street Art/Graffiti,62d9f40cf94f7b425fd7dbc6
+1062,Somos Washington DC,2025-03-21,2025,38.93711111,-77.03301944,1,Text added,Public,Columbia Heights,Street Art/Graffiti,62d9f40cf94f7b425fd7dbc6
 1063,Spice 6,2019-10-01,2019,38.89978889,-77.02181111,2,Star/s replaced,Public,Chinatown,Street Art/Graffiti,5dfbcaf59791fe001a4b113b
 1064,Spiders,2016-11-01,2016,,,,Star/s replaced,Digital,Digital,Street Art/Graffiti,59358f4db2df1d00188e6971
 1065,SSW XXX,2015-07-01,2015,38.9350188,-77.0244305,1,Star/s replaced,Commercial,Petworth,Street Art/Graffiti,576c2cbb22e5a742034c68fc
@@ -1063,7 +1063,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1075,Tree Box Fence,2017-07-01,2017,,,,Spatially reconfigured,Digital,Digital,Personal Adornment,5a4ea0cfa703c50018f844c7
 1076,Tree Box Fence 2,2018-02-01,2018,38.911998,-77.019141,6,Spatially reconfigured,Public,Logan Circle,Personal Adornment,5b340771c03b3800182e69ba
 1077,Undecipherable wall graffiti,2016-05-01,2016,38.91875,-77.022447,1,Spatially reconfigured,Public,Shaw,Street Art/Graffiti,592d9f7a62eea10018c30d4c
-1078,Union Market Graffiti,,,38.90843333,-76.99838889,5,Star/s replaced,Public,NoMa,Street Art/Graffiti,62dac58bd5a7ea12753763b9
+1078,Union Market Graffiti,2025-03-21,2025,38.90843333,-76.99838889,5,Star/s replaced,Public,NoMa,Street Art/Graffiti,62dac58bd5a7ea12753763b9
 1079,Upside down light pole graffiti,2015-07-01,2015,38.91114,-77.0407973,2,Star/s replaced,Public,Dupont Circle,Street Art/Graffiti,576c2cbb22e5a742034c68f3
 1080,Uptown DC,2019-05-01,2019,38.93016944,-77.02328611,1,Spatially reconfigured,Public,Park View,Street Art/Graffiti,5ceee1b20740b7001afc9fdb
 1081,Vote Harvey Dent,2016-10-01,2016,38.904024,-77.069895,2,Text added,Public,Georgetown,Street Art/Graffiti,59358d16b2df1d00188e6970
@@ -1082,13 +1082,13 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1095,XXX Est. 2013,2017-11-01,2017,38.9004389,-76.9890445,6,Star/s replaced,Commercial,Trinidad,Street Art/Graffiti,5a54ee9a83b58f001a1a87f1
 1096,Yellow Cat,2020-03-01,2020,38.9120869,-77.0656457,2,Alternate color/s,Public,Georgetown,Street Art/Graffiti,5eebc265beecf8001aa00c28
 1097,ZEN,2019-10-01,2019,38.91671389,-77.04179444,2,Star/s replaced,Public,Adams Morgan,Street Art/Graffiti,5dfbbc2b6d840a001a797fa5
-1098,Frederick Douglass cement mixer,,,38.9672879,-77.0753725,3,Incorporated into greater design,Public,Chevy Chase,Shop Local,62e2caa7226a529ca8c06399
-1099,202 Wink,,,38.9086101,-76.9974046,5,Spatially reconfigured,Public,Union Market,Cultural Consumption,62e74b53439b2c61a134a765
+1098,Frederick Douglass cement mixer,2025-03-21,2025,38.9672879,-77.0753725,3,Incorporated into greater design,Public,Chevy Chase,Shop Local,62e2caa7226a529ca8c06399
+1099,202 Wink,2025-03-21,2025,38.9086101,-76.9974046,5,Spatially reconfigured,Public,Union Market,Cultural Consumption,62e74b53439b2c61a134a765
 1100,B DC,2016-05-01,2016,38.9284229,-77.0350341,1,Partial flag,Public,Columbia Heights,Street Art/Graffiti,592d9cd362eea10018c30d4b
-1101,Canada DC flag hybrid,,,,,,Star/s replaced,Digital,Digital,Street Art/Graffiti,64c957b12f32698a8310ecae
+1101,Canada DC flag hybrid,2025-03-21,2025,,,,Star/s replaced,Digital,Digital,Street Art/Graffiti,64c957b12f32698a8310ecae
 1102,DC D+B,2014-09-01,2014,38.908653,-77.022782,6,Text added,Public,Shaw,Cultural Consumption,576c2cbb22e5a742034c6831
 1103,DC Should be a State,2020-06-27,2020,,,,Text added,Digital,Digital,Activism,62f32851aab237122238c447
-1104,DC with a Heart,,,38.8942247,-77.0788799,,Incorporated into greater design,Public,"Colonial Village, Arlington, VA",Street Art/Graffiti,62e749cc439b2c61a134a763
+1104,DC with a Heart,2025-03-21,2025,38.8942247,-77.0788799,,Incorporated into greater design,Public,"Colonial Village, Arlington, VA",Street Art/Graffiti,62e749cc439b2c61a134a763
 1105,Double Flag Design,2017-08-01,2017,38.9354523,-77.0731263,3,Text added,Commercial,McLean Gardens,Personal Adornment,5a4ff668beef190019b2cad7
 1106,Frankfurter Jungs,2018-01-01,2018,38.9359794,-77.0585405,3,Incorporated into greater design,Public,Cleveland Park,Cultural Consumption,5b33f9adc03b3800182e69b2
 1107,Fuzzy car sticker,2015-11-01,2015,38.9301496,-77.0239434,1,Alternate color/s,Public,Park View,Personal Adornment,576c2cbb22e5a742034c6934
@@ -1097,10 +1097,10 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1110,Remnant,2014-12-01,2014,38.927032,-77.036377,1,Text added,Public,Columbia Heights,Street Art/Graffiti,576c2cbb22e5a742034c6860
 1111,The District TV,2015-12-01,2015,,,,Text added,Private,Digital,Cultural Consumption,576c2cbb22e5a742034c6958
 1112,Washington book plate,2014-11-01,2014,38.7103598,-77.0839807,,Incorporated into greater design,Commercial,"Mt Vernon, VA",Cultural Consumption,576c2cbb22e5a742034c68d0
-1113,Matt Frumin,,,38.9405979,-77.0624781,3,Partial flag,Public,Cleveland Park,Electoral Campaign,62df761078a09d8ba2abacc9
-1114,Matt P with Flag,,,,,,,,,,
-1115,Keep DC Weird,,,38.930343,-77.0380998,1,Bar/s replaced,Public,Mt Pleasant,Activism,
-1116,Can't Mute DC,,,38.9400572,-77.0246889,4,Text added,Public,Petworth,Street Art/Graffiti,
+1113,Matt Frumin,2025-03-21,2025,38.9405979,-77.0624781,3,Partial flag,Public,Cleveland Park,Electoral Campaign,62df761078a09d8ba2abacc9
+1114,Matt P with Flag,2025-03-27,2025,,,,,,,,
+1115,Keep DC Weird,2025-03-27,2025,38.930343,-77.0380998,1,Bar/s replaced,Public,Mt Pleasant,Activism,
+1116,Can't Mute DC,2025-03-27,2025,38.9400572,-77.0246889,4,Text added,Public,Petworth,Street Art/Graffiti,
 1119,Chocolate City Wellness,2024-11-02,2024,38.9133435,-77.0452056,2,Incorporated into greater design,Liminal,Dupont Circle,Shop Local,
 1120,Born and Fed food truck,2024-11-15,2024,38.9354411,-77.0584398,3,Incorporated into greater design,Public,Cleveland Park,Shop Local,
 1121,End Gun Violence Together,2025-02-08,2025,38.9196417,-76.9998903,5,Incorporated into greater design,Public,Eckington,Activism,
@@ -1117,16 +1117,16 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1132,Jackson Reed Ultimate,2025-05-31,2025,38.9405979,-77.0624781,3,Star/s replaced,Public,Cleveland Park,Municipalish,
 1133,Aniekan mural at DCA (earring),2025-06-03,2025,38.8579498,-77.0453793,,Incorporated into greater design,Public,"Arlington, VA",Street Art/Graffiti,
 1134,Home Court,2025-06-12,2025,38.9082333,-77.0635324,2,Text added,Commercial,Georgetown,Shop Local,
-1135,Free DC 2,,,38.974721,-77.014113,4,Text added,Public,Takoma,Activism,
+1135,Free DC 2,2025-06-19,2025,38.974721,-77.014113,4,Text added,Public,Takoma,Activism,
 1136,Wizards architecture,2025-06-21,2025,38.897253,-77.019082,2,Spatially reconfigured,Public,Chinatown,Cultural Consumption,
 1137,At the National Building Museum 1,2025-06-21,2025,38.8977548,-77.0175512,2,Translated into new mode,Public,Chinatown,Street Art/Graffiti,
 1138,At the National Building Museum,2025-06-21,2025,38.8977548,-77.0175512,2,Incorporated into greater design,Public,Chinatown,Street Art/Graffiti,
 1139,The Count for DC Statehood,2025-06-21,2025,38.9086101,-76.9974046,5,Incorporated into greater design,Public,Union Market,Activism,
 1140,Side eye Xs and Zen,2025-06-26,2025,38.9309735,-77.029811,1,Translated into new mode,Public,Columbia Heights,Street Art/Graffiti,
 1141,Pro DC Statehood and Proud,2020-06-27,2020,38.9206606,-77.0714369,3,Incorporated into greater design,Public,Glover Park,Activism,
-1142,Tagged Statehood Mural,,,38.9079687,-77.0632741,2,Star/s replaced,Public,Georgetown,Street Art/Graffiti,
+1142,Tagged Statehood Mural,2025-07-07,2025,38.9079687,-77.0632741,2,Star/s replaced,Public,Georgetown,Street Art/Graffiti,
 1143,Letter I sticker,2025-05-12,2025,38.9106559,-77.0215826,6,Star/s replaced,Commercial,Logan Circle,Unknown,
-1144,DC flag with badge and blood,,,,,,Star/s replaced,Digital,Digital,Activism,
+1144,DC flag with badge and blood,2025-07-07,2025,,,,Star/s replaced,Digital,Digital,Activism,
 1146,Sulgrave Manor,2025-07-09,2025,38.9566708,-77.0711088,3,Partial flag,Liminal,Chevy Chase,Personal Adornment,
 1147,Conduit Road Public House,2025-07-12,2025,38.9256352,-77.1017136,3,Bar/s replaced,Commercial,Palisades,Shop Local,
 1148,Homes Not Stadiums,2025-07-16,2025,38.9472294,-77.0651749,3,Incorporated into greater design,Public,Cleveland Park,Activism,
@@ -1145,19 +1145,19 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1161,Capital Hill Boys Club 3,2025-08-12,2025,38.865935,-76.980965,8,Partial flag,Public,Anacostia,Street Art/Graffiti,
 1162,Capital Hill Boys Club 4,2025-08-12,2025,38.865935,-76.980965,8,Incorporated into greater design,Public,Anacostia,Street Art/Graffiti,
 1163,Capital Hill Boys Club 5,2025-08-12,2025,38.865935,-76.980965,8,Incorporated into greater design,Public,Anacostia,Street Art/Graffiti,
-1164,Vibes,,,38.9234773,-77.0410712,1,Text added,Public,Adams Morgan,Shop Local,
-1165,First sandwich sighting,,,,,,Bar/s replaced,Digital,Digital,Activism,
-1166,Sandwich flag on tshirt,,,,,,Bar/s replaced,Digital,Digital,Activism,
-1167,Free DC Sandwich flag,,,,,,Bar/s replaced,Digital,Digital,Activism,
+1164,Vibes,2025-09-05,2025,38.9234773,-77.0410712,1,Text added,Public,Adams Morgan,Shop Local,
+1165,First sandwich sighting,2025-09-05,2025,,,,Bar/s replaced,Digital,Digital,Activism,
+1166,Sandwich flag on tshirt,2025-09-05,2025,,,,Bar/s replaced,Digital,Digital,Activism,
+1167,Free DC Sandwich flag,2025-09-05,2025,,,,Bar/s replaced,Digital,Digital,Activism,
 1168,Original Sauce Company Mombo Sauce,2025-08-24,2025,38.9863896,-77.0998915,,Incorporated into greater design,Public,"Bethesda, MD",Shop Local,
-1169,District Alley,,,,,,Incorporated into greater design,Digital,Digital,Activism,
-1170,Beers from Washington DC,,,38.945194,-77.0638056,3,Text added,Commercial,Cleveland Park,Shop Local,
-1171,Sk8 DC Weekend,,,38.9483576,-77.044991,4,Translated into new mode,Public,Rock Creek Park,Cultural Consumption,
-1172,Dont Tread on DC,,,38.9120329,-77.0320523,2,Incorporated into greater design,Public,Logan Circle,Activism,
-1173,Free DC sidewalk chalk,,,38.9307332,-77.056556,3,Text added,Public,Cleveland Park,Activism,
-1174,Tsehay,,,38.9212909,-77.04187,1,Incorporated into greater design,Public,Adams Morgan,Shop Local,
-1175,Keep DC Fascist Free,,,38.9086101,-76.9974046,5,Text added,Public,Union Market,Activism,
-1176,Fascists F off,,,38.9212457,-77.0372668,1,Translated into new mode,Public,Columbia Heights,Activism,
+1169,District Alley,2025-09-05,2025,,,,Incorporated into greater design,Digital,Digital,Activism,
+1170,Beers from Washington DC,2025-09-05,2025,38.945194,-77.0638056,3,Text added,Commercial,Cleveland Park,Shop Local,
+1171,Sk8 DC Weekend,2025-09-05,2025,38.9483576,-77.044991,4,Translated into new mode,Public,Rock Creek Park,Cultural Consumption,
+1172,Dont Tread on DC,2025-09-05,2025,38.9120329,-77.0320523,2,Incorporated into greater design,Public,Logan Circle,Activism,
+1173,Free DC sidewalk chalk,2025-09-05,2025,38.9307332,-77.056556,3,Text added,Public,Cleveland Park,Activism,
+1174,Tsehay,2025-09-05,2025,38.9212909,-77.04187,1,Incorporated into greater design,Public,Adams Morgan,Shop Local,
+1175,Keep DC Fascist Free,2025-09-05,2025,38.9086101,-76.9974046,5,Text added,Public,Union Market,Activism,
+1176,Fascists F off,2025-09-07,2025,38.9212457,-77.0372668,1,Translated into new mode,Public,Columbia Heights,Activism,
 1177,Unofficial,2025-09-07,2025,38.9217529,-76.9977107,5,Incorporated into greater design,Public,Edgewood,Shop Local,
 1178,Free DC art,2025-09-18,2025,38.9741537,-77.0123738,,Text added,Liminal,Takoma,Activism,
 1179,You cant break us,2025-09-18,2025,38.9721386,-77.0164819,4,Incorporated into greater design,Public,Takoma,Activism,
@@ -1166,7 +1166,7 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1182,Resist Authoritarianism,2025-09-19,2025,38.9554465,-77.0696419,3,Text added,Commercial,Forest Hills,Activism,
 1183,Free DC PMA,2025-09-21,2025,38.9201596,-77.0420942,1,Star/s replaced,Liminal,Adams Morgan,Activism,
 1184,Wash Hydro,2025-09-21,2025,38.9202968,-77.0421641,1,Partial flag,Public,Adams Morgan,Shop Local,
-1185,Ace Hardware Pride,,,38.9244659,-77.0395959,1,Alternate color/s,Liminal,Adams Morgan,Activism,
+1185,Ace Hardware Pride,2025-10-20,2025,38.9244659,-77.0395959,1,Alternate color/s,Liminal,Adams Morgan,Activism,
 1186,We Will Win,2025-09-26,2025,38.931246,-77.038453,1,Text added,Public,Mt Pleasant,Activism,
 1187,Conoce Tus Derechos,2025-09-26,2025,38.9281398,-77.0369378,1,Text added,Public,Mt Pleasant,Activism,
 1188,Go Go Juice,2025-10-04,2025,38.9127502,-77.031844,2,Text added,Commercial,Logan Circle,Shop Local,
@@ -1178,77 +1178,77 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1194,Shakespeare Theatre Company sweatshirt,2025-10-26,2025,38.8972584,-77.0202267,2,Alternate color/s,Commercial,Chinatown,Cultural Consumption,
 1195,Leda Black Rat Flag,2025-11-29,2025,38.8969924,-77.0224383,2,Star/s replaced,Public,Penn Quarter,Personal Adornment,
 1196,Homegrown Holidays,2025-11-29,2025,38.8969924,-77.0224383,2,Translated into new mode,Public,Penn Quarter,Shop Local,
-1197,Kucheh DC United beanie,,,27.3360773,60.7642149,,Both replaced,Digital,Digital,Personal Adornment,
-1198,Force Free DC dog training,,,38.9328673,-76.9908031,5,Incorporated into greater design,Commercial,Brookland,Shop Local,
-1199,Nationals W with stars,,,38.891412,-77.015362,2,Partial flag,Public,National Mall,Personal Adornment,
-1200,Bucket List,,,38.9435609,-77.0640204,3,Spatially reconfigured,Public,Cleveland Park,Cultural Consumption,
+1197,Kucheh DC United beanie,2025-12-08,2025,27.3360773,60.7642149,,Both replaced,Digital,Digital,Personal Adornment,
+1198,Force Free DC dog training,2026-01-18,2026,38.9328673,-76.9908031,5,Incorporated into greater design,Commercial,Brookland,Shop Local,
+1199,Nationals W with stars,2026-01-18,2026,38.891412,-77.015362,2,Partial flag,Public,National Mall,Personal Adornment,
+1200,Bucket List,2026-01-18,2026,38.9435609,-77.0640204,3,Spatially reconfigured,Public,Cleveland Park,Cultural Consumption,
 1201,Terry Lynch,2026-01-10,2026,38.9333743,-77.0452367,1,Partial flag,Public,Mt Pleasant,Electoral Campaign,
-1202,More Affordable DC,,,38.9389977,-77.0611338,3,Partial flag,Public,Cleveland Park,Activism,
-1203,We Power DC,,,38.9346466,-77.0583024,3,Translated into new mode,Public,Cleveland Park,Activism,
-1204,Not Greenland,,,,,,Partial flag,Digital,Digital,Activism,
-1205,DC History Center timeline,,,38.9025677,-77.0229533,2,Incorporated into greater design,Public,Penn Quarter,Cultural Consumption,
-1206,Make Federal Control Extinct,,,38.9310073,-77.0449458,1,Star/s replaced,Public,Mt Pleasant,Activism,
+1202,More Affordable DC,2026-01-18,2026,38.9389977,-77.0611338,3,Partial flag,Public,Cleveland Park,Activism,
+1203,We Power DC,2026-01-18,2026,38.9346466,-77.0583024,3,Translated into new mode,Public,Cleveland Park,Activism,
+1204,Not Greenland,2026-01-29,2026,,,,Partial flag,Digital,Digital,Activism,
+1205,DC History Center timeline,2026-01-29,2026,38.9025677,-77.0229533,2,Incorporated into greater design,Public,Penn Quarter,Cultural Consumption,
+1206,Make Federal Control Extinct,2026-01-29,2026,38.9310073,-77.0449458,1,Star/s replaced,Public,Mt Pleasant,Activism,
 1207,Zen Xander,2026-02-06,2026,38.9306955,-77.0343766,1,Star/s replaced,Public,Columbia Heights,Street Art/Graffiti,
 1208,DC Statehood bumper sticker,2026-02-06,2026,38.9422955,-77.0697746,3,Incorporated into greater design,Public,Cleveland Park,Activism,
-1209,Framed flag badge,,,38.9456281,-77.0646892,3,Text added,Commercial,Cleveland Park,Shop Local,
-1210,Multi-colored hoodie,,,38.9456281,-77.0646892,3,Alternate color/s,Commercial,Cleveland Park,Personal Adornment,
-1211,Stop light boosters,,,38.912787,-77.0321987,2,Incorporated into greater design,Liminal,Logan Circle,Street Art/Graffiti,
-1212,Goodweather for Mayor,,,38.9405399,-77.0629296,3,Alternate color/s,Public,Cleveland Park,Electoral Campaign,
-1213,Where weed is legal,,,38.9435609,-77.0640204,3,Star/s replaced,Public,Cleveland Park,Cultural Consumption,
-1214,District Pilates rusty sign,,,38.9074181,-77.0241737,2,Bar/s replaced,Liminal,Mt Vernon Square,Shop Local,
-1215,Free DC art sticker,,,38.9064514,-77.0249855,2,Text added,Public,Mt Vernon Square,Activism,
-1216,Dont Tread on DC sticker,,,38.9064514,-77.0249855,2,Incorporated into greater design,Public,Mt Vernon Square,Activism,
-1217,Bongo District,,,38.9064514,-77.0249855,2,Translated into new mode,Public,Mt Vernon Square,Cultural Consumption,
-1218,Stand up for your rights,,,38.9064514,-77.0249855,2,Alternate color/s,Public,Mt Vernon Square,Activism,
-1219,Just Chill DC Dispensary,,,38.9064514,-77.0249855,2,Incorporated into greater design,Public,Mt Vernon Triangle,Shop Local,
-1220,Reelect Brian Schwalb,,,38.9366224,-77.0594804,3,Alternate color/s,Public,Cleveland Park,Electoral Campaign,
-1221,Kenyan MacDuffie for Mayor,,,38.9366224,-77.0594804,3,Partial flag,Public,Cleveland Park,Electoral Campaign,
-1222,Gross for Mayor,,,38.9347891,-77.0574826,3,Spatially reconfigured,Liminal,Cleveland Park,Electoral Campaign,
-1223,No idea,,,38.9376615,-77.0601047,3,Incorporated into greater design,Public,Cleveland Park,Unknown,
-1224,Streets Market blue,,,38.9049649,-77.0290334,2,Alternate color/s,Commercial,Mt Vernon Square,Shop Local,
-1225,Love Thy Neighbor as Thyself,,,38.9094895,-77.0317018,2,Both replaced,Public,Logan Circle,Street Art/Graffiti,
-1226,Street Scene from a workshop,,,38.8950368,-77.0365427,2,Both replaced,Public,Mt Vernon Square,Cultural Consumption,
-1227,We heart Kennedy mural,,,38.956434,-77.0287116,4,Incorporated into greater design,Public,Brightwood Park,Street Art/Graffiti,
-1228,DC History Center workshop,,,38.9025677,-77.0229533,2,Text added,Public,Mt Vernon Square,Cultural Consumption,
-1229,DC Deserves to be Free by Alex Aspiazu,,,38.9025677,-77.0229533,2,Incorporated into greater design,Public,Mt Vernon Square,Activism,
-1230,Eggs and bacon 2 framed print,,,38.903566,-77.021703,6,Both replaced,Commercial,Mt Vernon Square,Shop Local,
-1231,Always Towing,,,38.9409947,-77.0625961,3,Text added,Public,Cleveland Park,Municipalish,
-1232,Rhonda Hamilton for Mayor (this is Rhonda Hamilton herself!),,,38.8972468,-77.0175753,2,Text added,Public,Penn Quarter,Electoral Campaign,
-1233,Hamilton for Mayor postcard,,,38.8972468,-77.0175753,2,Translated into new mode,Public,Penn Quarter,Electoral Campaign,
-1234,Yoga Heights 2,,,38.9753035,-77.0157231,4,Alternate color/s,Liminal,Takoma,Shop Local,
-1235,District Ultras 2,,,38.9749046,-77.0133491,,Star/s replaced,Public,"Takoma Park, MD",Cultural Consumption,
+1209,Framed flag badge,2026-03-14,2026,38.9456281,-77.0646892,3,Text added,Commercial,Cleveland Park,Shop Local,
+1210,Multi-colored hoodie,2026-03-14,2026,38.9456281,-77.0646892,3,Alternate color/s,Commercial,Cleveland Park,Personal Adornment,
+1211,Stop light boosters,2026-03-14,2026,38.912787,-77.0321987,2,Incorporated into greater design,Liminal,Logan Circle,Street Art/Graffiti,
+1212,Goodweather for Mayor,2026-03-14,2026,38.9405399,-77.0629296,3,Alternate color/s,Public,Cleveland Park,Electoral Campaign,
+1213,Where weed is legal,2026-03-14,2026,38.9435609,-77.0640204,3,Star/s replaced,Public,Cleveland Park,Cultural Consumption,
+1214,District Pilates rusty sign,2026-03-14,2026,38.9074181,-77.0241737,2,Bar/s replaced,Liminal,Mt Vernon Square,Shop Local,
+1215,Free DC art sticker,2026-03-14,2026,38.9064514,-77.0249855,2,Text added,Public,Mt Vernon Square,Activism,
+1216,Dont Tread on DC sticker,2026-03-14,2026,38.9064514,-77.0249855,2,Incorporated into greater design,Public,Mt Vernon Square,Activism,
+1217,Bongo District,2026-03-14,2026,38.9064514,-77.0249855,2,Translated into new mode,Public,Mt Vernon Square,Cultural Consumption,
+1218,Stand up for your rights,2026-03-14,2026,38.9064514,-77.0249855,2,Alternate color/s,Public,Mt Vernon Square,Activism,
+1219,Just Chill DC Dispensary,2026-03-14,2026,38.9064514,-77.0249855,2,Incorporated into greater design,Public,Mt Vernon Triangle,Shop Local,
+1220,Reelect Brian Schwalb,2026-03-14,2026,38.9366224,-77.0594804,3,Alternate color/s,Public,Cleveland Park,Electoral Campaign,
+1221,Kenyan MacDuffie for Mayor,2026-03-14,2026,38.9366224,-77.0594804,3,Partial flag,Public,Cleveland Park,Electoral Campaign,
+1222,Gross for Mayor,2026-03-14,2026,38.9347891,-77.0574826,3,Spatially reconfigured,Liminal,Cleveland Park,Electoral Campaign,
+1223,No idea,2026-03-14,2026,38.9376615,-77.0601047,3,Incorporated into greater design,Public,Cleveland Park,Unknown,
+1224,Streets Market blue,2026-03-15,2026,38.9049649,-77.0290334,2,Alternate color/s,Commercial,Mt Vernon Square,Shop Local,
+1225,Love Thy Neighbor as Thyself,2026-03-15,2026,38.9094895,-77.0317018,2,Both replaced,Public,Logan Circle,Street Art/Graffiti,
+1226,Street Scene from a workshop,2026-03-17,2026,38.8950368,-77.0365427,2,Both replaced,Public,Mt Vernon Square,Cultural Consumption,
+1227,We heart Kennedy mural,2026-03-19,2026,38.956434,-77.0287116,4,Incorporated into greater design,Public,Brightwood Park,Street Art/Graffiti,
+1228,DC History Center workshop,2026-03-19,2026,38.9025677,-77.0229533,2,Text added,Public,Mt Vernon Square,Cultural Consumption,
+1229,DC Deserves to be Free by Alex Aspiazu,2026-03-20,2026,38.9025677,-77.0229533,2,Incorporated into greater design,Public,Mt Vernon Square,Activism,
+1230,Eggs and bacon 2 framed print,2026-03-21,2026,38.903566,-77.021703,6,Both replaced,Commercial,Mt Vernon Square,Shop Local,
+1231,Always Towing,2026-03-21,2026,38.9409947,-77.0625961,3,Text added,Public,Cleveland Park,Municipalish,
+1232,Rhonda Hamilton for Mayor (this is Rhonda Hamilton herself!),2026-03-22,2026,38.8972468,-77.0175753,2,Text added,Public,Penn Quarter,Electoral Campaign,
+1233,Hamilton for Mayor postcard,2026-03-22,2026,38.8972468,-77.0175753,2,Translated into new mode,Public,Penn Quarter,Electoral Campaign,
+1234,Yoga Heights 2,2026-03-22,2026,38.9753035,-77.0157231,4,Alternate color/s,Liminal,Takoma,Shop Local,
+1235,District Ultras 2,2026-03-22,2026,38.9749046,-77.0133491,,Star/s replaced,Public,"Takoma Park, MD",Cultural Consumption,
 1236,Walk Sheet Music,2026-03-26,2026,38.88689545731352,-77.03758656978607,2,Both replaced,Public,National Mall,Street Art/Graffiti,
-1237,Brooke Pinto,,,38.9435609,-77.0640204,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,
-1238,Janeese Lewis George,,,38.9435609,-77.0640204,3,Text added,Public,Cleveland Park,Electoral Campaign,
-1239,Matt Frumin 2,,,38.9435609,-77.0640204,3,Partial flag,Public,Cleveland Park,Electoral Campaign,
-1240,DC Kosher,,,38.9011788,-77.0292827,2,Translated into new mode,Liminal,Penn Quarter,Shop Local,
-1241,Occupy Deez Nuts Chinga La Migra,,,38.932611,-77.0264989,1,Text added,Public,Columbia Heights,Activism,
-1242,Rashida Brown for Council,,,38.9369372,-77.0241656,4,Spatially reconfigured,Public,Petworth,Electoral Campaign,
-1243,Candace for Council,,,38.9369372,-77.0241656,4,Spatially reconfigured,Public,Petworth,Electoral Campaign,
-1244,Jackie for Ward 1,,,38.9314909,-77.0236863,1,Partial flag,Public,Petworth,Electoral Campaign,
-1245,DC Peace Team,,,,,,Incorporated into greater design,Digital,Digital,Activism,
-1246,Janeese for Mayor stocking cap,,,38.9404176,-77.0633633,3,Text added,Public,Cleveland Park,Electoral Campaign,
-1247,Vote DC tire cover,,,38.9549099,-77.0865951,3,Incorporated into greater design,Public,Friendship Heights,Activism,
-1248,Chocolate City tote,,,38.955503,-77.0695948,3,Partial flag,Commercial,Forest Hills,Personal Adornment,
-1249,Greg Jackson for Council,,,38.9405399,-77.0629296,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,
-1250,DC Youth Futbol Club,,,38.9274516,-77.0421867,1,Incorporated into greater design,Public,Adams Morgan,Cultural Consumption,
-1251,Black Lives Matter window,,,38.9270733,-77.0226914,1,Translated into new mode,Liminal,Columbia Heights,Activism,
-1252,Dyana for Council,,,38.9448891,-77.0662906,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,
-1253,Harriets Wildest Dreams,,,,,,Incorporated into greater design,Digital,Digital,Activism,
-1254,Street Lawyer Dispensary,,,38.9344607,-77.0583741,3,Incorporated into greater design,Liminal,Cleveland Park,Shop Local,
-1255,Street Lawyer Services,,,38.9344607,-77.0583741,3,Incorporated into greater design,Liminal,Cleveland Park,Shop Local,
-1256,DC Mayoral Sustainability Forum,,,,,,Spatially reconfigured,Digital,Digital,Electoral Campaign,
-1257,National Guard Not Welcome Here,,,38.9222351,-76.9935454,5,Text added,Public,Edgewood,Activism,
-1258,Free DC handwritten,,,38.9222351,-76.9935454,5,Text added,Public,Edgewood,Activism,
-1259,Scratched out flyer,,,38.9222351,-76.9935454,5,Text added,Public,Edgewood,Shop Local,
-1260,Flavor of the District,,,38.925231,-76.995725,5,Text added,Commercial,Edgewood,Shop Local,
-1261,Metropolitan Beer Trail,,,38.925231,-76.995725,5,Incorporated into greater design,Commercial,Edgewood,Shop Local,
-1262,Spark,,,38.925231,-76.995725,5,Star/s replaced,Commercial,Edgewood,Street Art/Graffiti,
-1263,Plumbers Gasfitters,,,38.8997296,-77.0205817,2,Incorporated into greater design,Public,Chinatown,Personal Adornment,
-1264,Holbrook for Congress,,,38.899731,-77.022069,2,Text added,Public,Chinatown,Electoral Campaign,
+1237,Brooke Pinto,2026-04-06,2026,38.9435609,-77.0640204,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,
+1238,Janeese Lewis George,2026-04-06,2026,38.9435609,-77.0640204,3,Text added,Public,Cleveland Park,Electoral Campaign,
+1239,Matt Frumin 2,2026-04-06,2026,38.9435609,-77.0640204,3,Partial flag,Public,Cleveland Park,Electoral Campaign,
+1240,DC Kosher,2026-04-06,2026,38.9011788,-77.0292827,2,Translated into new mode,Liminal,Penn Quarter,Shop Local,
+1241,Occupy Deez Nuts Chinga La Migra,2026-04-21,2026,38.932611,-77.0264989,1,Text added,Public,Columbia Heights,Activism,
+1242,Rashida Brown for Council,2026-04-25,2026,38.9369372,-77.0241656,4,Spatially reconfigured,Public,Petworth,Electoral Campaign,
+1243,Candace for Council,2026-04-25,2026,38.9369372,-77.0241656,4,Spatially reconfigured,Public,Petworth,Electoral Campaign,
+1244,Jackie for Ward 1,2026-04-25,2026,38.9314909,-77.0236863,1,Partial flag,Public,Petworth,Electoral Campaign,
+1245,DC Peace Team,2026-04-25,2026,,,,Incorporated into greater design,Digital,Digital,Activism,
+1246,Janeese for Mayor stocking cap,2026-04-25,2026,38.9404176,-77.0633633,3,Text added,Public,Cleveland Park,Electoral Campaign,
+1247,Vote DC tire cover,2026-04-25,2026,38.9549099,-77.0865951,3,Incorporated into greater design,Public,Friendship Heights,Activism,
+1248,Chocolate City tote,2026-04-25,2026,38.955503,-77.0695948,3,Partial flag,Commercial,Forest Hills,Personal Adornment,
+1249,Greg Jackson for Council,2026-04-25,2026,38.9405399,-77.0629296,3,Spatially reconfigured,Public,Cleveland Park,Electoral Campaign,
+1250,DC Youth Futbol Club,2026-04-25,2026,38.9274516,-77.0421867,1,Incorporated into greater design,Public,Adams Morgan,Cultural Consumption,
+1251,Black Lives Matter window,2026-04-25,2026,38.9270733,-77.0226914,1,Translated into new mode,Liminal,Columbia Heights,Activism,
+1252,Dyana for Council,2026-04-25,2026,38.9448891,-77.0662906,3,Incorporated into greater design,Public,Cleveland Park,Electoral Campaign,
+1253,Harriets Wildest Dreams,2026-04-25,2026,,,,Incorporated into greater design,Digital,Digital,Activism,
+1254,Street Lawyer Dispensary,2026-04-25,2026,38.9344607,-77.0583741,3,Incorporated into greater design,Liminal,Cleveland Park,Shop Local,
+1255,Street Lawyer Services,2026-04-25,2026,38.9344607,-77.0583741,3,Incorporated into greater design,Liminal,Cleveland Park,Shop Local,
+1256,DC Mayoral Sustainability Forum,2026-04-25,2026,,,,Spatially reconfigured,Digital,Digital,Electoral Campaign,
+1257,National Guard Not Welcome Here,2026-04-25,2026,38.9222351,-76.9935454,5,Text added,Public,Edgewood,Activism,
+1258,Free DC handwritten,2026-04-25,2026,38.9222351,-76.9935454,5,Text added,Public,Edgewood,Activism,
+1259,Scratched out flyer,2026-04-25,2026,38.9222351,-76.9935454,5,Text added,Public,Edgewood,Shop Local,
+1260,Flavor of the District,2026-04-25,2026,38.925231,-76.995725,5,Text added,Commercial,Edgewood,Shop Local,
+1261,Metropolitan Beer Trail,2026-04-25,2026,38.925231,-76.995725,5,Incorporated into greater design,Commercial,Edgewood,Shop Local,
+1262,Spark,2026-04-25,2026,38.925231,-76.995725,5,Star/s replaced,Commercial,Edgewood,Street Art/Graffiti,
+1263,Plumbers Gasfitters,2026-04-25,2026,38.8997296,-77.0205817,2,Incorporated into greater design,Public,Chinatown,Personal Adornment,
+1264,Holbrook for Congress,2026-04-25,2026,38.899731,-77.022069,2,Text added,Public,Chinatown,Electoral Campaign,
 1265,US Botanic Garden,2026-04-29,2026,38.88682377628241,-77.01233446598053,6,Both replaced,Public,National Mall,Street Art/Graffiti,
 1266,Dupee for DC,2026-06-10,2026,38.8863019,-76.9289842,7,Alternate color/s,Public,Marshall Heights,Electoral Campaign,
-1267,Make DC a State,,,38.9320162,-77.038484,1,Incorporated into greater design,Public,Mt Pleasant,Activism,
+1267,Make DC a State,2026-06-17,2026,38.9320162,-77.038484,1,Incorporated into greater design,Public,Mt Pleasant,Activism,
 1269,DCity Smokehouse Anacostia,2026-06-17,2026,38.867015,-76.986923,8,Star/s replaced,Public,Anacostia,Shop Local,
 1270,Grubb's Southeast,2026-06-17,2026,38.8676092,-76.9880394,8,Bar/s replaced,Public,Anacostia,Shop Local,
 1271,Mosaic Mural,2026-06-17,2026,,,,Incorporated into greater design,Public,Anacostia,Street Art/Graffiti,
@@ -1372,19 +1372,19 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1393,Capitol Hill Scouts,2026-09-01,2026,38.8951974,-76.9833433,6,Incorporated into greater design,Public,Capitol Hill,Personal Adornment,
 1394,Spin Time Records,2026-08-27,2026,,,6,Incorporated into greater design,Public,Capitol Hill,Shop Local,
 1395,Go Home National Guard,2026-08-27,2026,38.8865874,-76.9964703,6,Incorporated into greater design,Public,Eastern Market,Activism,
-1397,DC Water Wizards,,,38.8863258,-76.9970147,6,Incorporated into greater design,Public,Eastern Market,Cultural Consumption,
+1397,DC Water Wizards,2026-09-04,2026,38.8863258,-76.9970147,6,Incorporated into greater design,Public,Eastern Market,Cultural Consumption,
 1398,DC Freedom Run,2026-09-13,2026,38.8999697,-76.9880836,6,Star/s replaced,Public,H Street,Personal Adornment,
 1399,Travel Tattoo,2026-09-06,2026,38.9087938,-77.0015314,5,Both replaced,Liminal,Union Market,Personal Adornment,
 1400,Notre Dame Washington DC Club Sticker,2026-09-13,2026,38.9098174,-77.0644255,2,Incorporated into greater design,Commercial,Georgetown,Cultural Consumption,
 1401,Cemetery Bench Flag,2026-09-06,2026,38.8826554,-76.9788787,6,Star/s replaced,Public,Capitol Hill,Personal Adornment,
-1402,Congrats Sign,,,38.9296271,-77.0236041,1,Spatially reconfigured,Public,Columbia Heights,Personal Adornment,
+1402,Congrats Sign,2026-09-15,2026,38.9296271,-77.0236041,1,Spatially reconfigured,Public,Columbia Heights,Personal Adornment,
 1403,Seasick Gladiator,2026-09-09,2026,38.926621,-77.03663,1,Incorporated into greater design,Public,Mt Pleasant,Personal Adornment,
 1404,Toro Bar,2026-09-14,2026,38.9375052,-77.033088,1,Incorporated into greater design,Public,Petworth,Shop Local,
 1405,Side Eye Zen Petworth,2026-09-14,2026,38.9372071,-77.032622,1,Star/s replaced,Public,Petworth,Street Art/Graffiti,
 1406,Embers DC,2026-09-14,2026,,,1,Addition to flag,Public,Petworth,Shop Local,
-1407,DC State Fair Quilted Pie,,,,,,Translated into new mode,Digital,Digital,Cultural Consumption,
-1408,DC Dentist,,,38.9733343,-77.0143699,4,Incorporated into greater design,Liminal,Takoma,Shop Local,
-1409,Salsa vs Go go,,,,,,Text added,Digital,Digital,Cultural Consumption,
+1407,DC State Fair Quilted Pie,2026-09-20,2026,,,,Translated into new mode,Digital,Digital,Cultural Consumption,
+1408,DC Dentist,2026-09-20,2026,38.9733343,-77.0143699,4,Incorporated into greater design,Liminal,Takoma,Shop Local,
+1409,Salsa vs Go go,2026-09-23,2026,,,,Text added,Digital,Digital,Cultural Consumption,
 1410,DC Movie Club post,2026-09-08,2026,,,,Translated into new mode,Digital,Digital,Cultural Consumption,
 1411,Blunt DC,2026-09-16,2026,38.902444,-77.0367991,2,Incorporated into greater design,Liminal,Other,Shop Local,
 1412,Capitol Hill Porch Fest,2026-09-30,2026,38.8947974,-77.0065323,6,Incorporated into greater design,Public,Capitol Hill,Cultural Consumption,
@@ -1409,12 +1409,12 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1431,Rami for DC Mayor,2026-10-25,2026,38.9456281,-77.0646892,3,Text added,Public,Cleveland Park,Electoral Campaign,
 1432,Guide to Indigenous DC,2026-10-26,2026,,,,Incorporated into greater design,Digital,Digital,Cultural Consumption,
 1433,Karrenthya Simmons,2026-10-26,2026,38.9646397,-77.0749074,3,Spatially reconfigured,Public,Chevy Chase,Electoral Campaign,
-1434,Reelect Carol Grunewald,,,38.9651517,-77.0751084,3,Partial flag,Public,Chevy Chase,Electoral Campaign,
+1434,Reelect Carol Grunewald,2026-10-27,2026,38.9651517,-77.0751084,3,Partial flag,Public,Chevy Chase,Electoral Campaign,
 1435,Winter Ready DC,2026-10-26,2026,38.9655914,-77.075413,3,Star/s replaced,Public,Chevy Chase,Municipalish,
 1436,Calling Local Sports Fans,2026-10-26,2026,38.9655914,-77.075413,3,Incorporated into greater design,Public,Chevy Chase,Cultural Consumption,
 1437,Liz Nagy,2026-10-26,2026,38.9655914,-77.075413,3,Partial flag,Public,Chevy Chase,Electoral Campaign,
 1438,Simple Underground Stage Concert Bill,2026-10-26,2026,38.9636655,-77.0753564,3,Incorporated into greater design,Commercial,Chevy Chase,Cultural Consumption,
-1439,Homemade Valentine's Day card,,,38.8950982,-77.0363849,,Star/s replaced,Digital,Digital,Personal Adornment,
+1439,Homemade Valentine's Day card,2026-11-01,2026,38.8950982,-77.0363849,,Star/s replaced,Digital,Digital,Personal Adornment,
 1440,DC Tool Library,2026-10-31,2026,,,,Both replaced,Digital,Digital,Activism,
 1441,District of Pupusas,2026-10-31,2026,,,,Bar/s replaced,Digital,Digital,Cultural Consumption,
 1442,Save Hains Point,2026-11-02,2026,,,,Alternate color/s,Digital,Digital,Activism,
@@ -1425,19 +1425,19 @@ item_id,title,date,year,latitude,longitude,ward,adaptation,space_type,neighborho
 1447,Riff on Free DC lawn sign,2026-11-15,2026,38.9432462,-77.0728734,3,Addition to flag,Liminal,Tenleytown,Activism,
 1448,Hands off Hains tshirt back,2026-11-16,2026,38.89619,-76.9843524,6,Incorporated into greater design,Private,Capitol Hill,Activism,
 1449,Hands off Hains tshirt front,2026-11-16,2026,38.89619,-76.9843524,6,Text added,Private,Capitol Hill,Activism,
-1450,Made in DC Christmas Market,,,38.897289,-77.023111,2,Text added,Public,Chinatown,Shop Local,
-1451,Ornaments and garland card at Christmas Market,,,38.897289,-77.023111,2,Both replaced,Public,Chinatown,Shop Local,
-1452,Decorated tshirt design at Christmas Market,,,38.897289,-77.023108,2,Incorporated into greater design,Public,Chinatown,Shop Local,
-1453,BDAY BB at Christmas Market,,,38.897289,-77.023108,2,Incorporated into greater design,Public,Chinatown,Shop Local,
-1454,Activities Calendar at We Make DC store,,,38.9049534,-77.041084,2,Partial flag,Liminal,Dupont Circle,Shop Local,
-1455,We Make DC mission statement,,,38.9049534,-77.041084,2,Spatially reconfigured,Commercial,Dupont Circle,Shop Local,
-1456,51 sweatshirt,,,38.9049534,-77.041084,2,Translated into new mode,Commercial,Dupont Circle,Shop Local,
-1457,DC Bear Circled,,,38.9049534,-77.041084,2,Incorporated into greater design,Commercial,Dupont Circle,Cultural Consumption,
-1458,DC Bands New Vinyl,,,38.9049534,-77.041084,2,Text added,Commercial,Dupont Circle,Cultural Consumption,
-1459,The 202 Neighborhoods That Make DC,,,38.9049534,-77.041084,2,Spatially reconfigured,Commercial,Dupont Circle,Cultural Consumption,
-1460,My Community Chalk Drawing,,,38.9049534,-77.041084,2,Bar/s replaced,Commercial,Dupont Circle,Street Art/Graffiti,
-1461,District Leatherworks bag,,,38.9049534,-77.041084,2,Partial flag,Commercial,Dupont Circle,Shop Local,
-1462,We Make DC Mural,,,38.9049534,-77.041084,2,Incorporated into greater design,Commercial,Dupont Circle,Street Art/Graffiti,
-1463,DC EUC,,,38.9660495,-77.0881893,,Text added,Public,Bethesda,Personal Adornment,
-1464,The Culture Curious postcard at Hirschhorn,,,38.8886389,-77.0232168,2,Incorporated into greater design,Public,National Mall,Cultural Consumption,
-1465,DC State Fair Homegrown ribbon,,,38.9295747,-77.0236346,1,Star/s replaced,Commercial,Park View,Shop Local,
+1450,Made in DC Christmas Market,2026-12-06,2026,38.897289,-77.023111,2,Text added,Public,Chinatown,Shop Local,
+1451,Ornaments and garland card at Christmas Market,2026-12-06,2026,38.897289,-77.023111,2,Both replaced,Public,Chinatown,Shop Local,
+1452,Decorated tshirt design at Christmas Market,2026-12-06,2026,38.897289,-77.023108,2,Incorporated into greater design,Public,Chinatown,Shop Local,
+1453,BDAY BB at Christmas Market,2026-12-06,2026,38.897289,-77.023108,2,Incorporated into greater design,Public,Chinatown,Shop Local,
+1454,Activities Calendar at We Make DC store,2026-12-06,2026,38.9049534,-77.041084,2,Partial flag,Liminal,Dupont Circle,Shop Local,
+1455,We Make DC mission statement,2026-12-06,2026,38.9049534,-77.041084,2,Spatially reconfigured,Commercial,Dupont Circle,Shop Local,
+1456,51 sweatshirt,2026-12-06,2026,38.9049534,-77.041084,2,Translated into new mode,Commercial,Dupont Circle,Shop Local,
+1457,DC Bear Circled,2026-12-06,2026,38.9049534,-77.041084,2,Incorporated into greater design,Commercial,Dupont Circle,Cultural Consumption,
+1458,DC Bands New Vinyl,2026-12-06,2026,38.9049534,-77.041084,2,Text added,Commercial,Dupont Circle,Cultural Consumption,
+1459,The 202 Neighborhoods That Make DC,2026-12-06,2026,38.9049534,-77.041084,2,Spatially reconfigured,Commercial,Dupont Circle,Cultural Consumption,
+1460,My Community Chalk Drawing,2026-12-06,2026,38.9049534,-77.041084,2,Bar/s replaced,Commercial,Dupont Circle,Street Art/Graffiti,
+1461,District Leatherworks bag,2026-12-06,2026,38.9049534,-77.041084,2,Partial flag,Commercial,Dupont Circle,Shop Local,
+1462,We Make DC Mural,2026-12-06,2026,38.9049534,-77.041084,2,Incorporated into greater design,Commercial,Dupont Circle,Street Art/Graffiti,
+1463,DC EUC,2026-12-06,2026,38.9660495,-77.0881893,,Text added,Public,Bethesda,Personal Adornment,
+1464,The Culture Curious postcard at Hirschhorn,2026-12-09,2026,38.8886389,-77.0232168,2,Incorporated into greater design,Public,National Mall,Cultural Consumption,
+1465,DC State Fair Homegrown ribbon,2026-12-09,2026,38.9295747,-77.0236346,1,Star/s replaced,Commercial,Park View,Shop Local,
