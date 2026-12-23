@@ -7,14 +7,17 @@ Pulls current items from dcadapters.omeka.net and rebuilds:
 
 Run:  python3 refresh_from_omeka.py
 Keep chart_template.html and map_template.html in the same folder.
+On GitHub it runs automatically; the key, if any, comes from the OMEKA_API_KEY secret.
 Needs:  pip3 install requests
 """
-import csv, json, re, sys, time, math
+import csv, json, os, re, sys, time, math
 from datetime import datetime
 import requests
 
 BASE = "https://dcadapters.omeka.net/api"
-API_KEY = ""   # optional; paste your key here to include non-public items
+API_KEY = os.environ.get("OMEKA_API_KEY", "")   # optional; paste a key between the last quotes to include non-public items
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.environ.get("OUT_DIR", HERE)          # where the finished files are written
 # Element IDs on your site
 E = dict(title=50, date=40, identifier=43, adaptation=52, neighborhood=53, space=54, subject=55, ward=56)
 PER = 50
@@ -61,6 +64,11 @@ for g in geos:
     except (KeyError, TypeError, ValueError): continue
     if iid and math.isfinite(lat) and math.isfinite(lon): pins[iid] = (lat, lon)
 
+if not items:
+    sys.exit("No items came back from Omeka. Nothing was written, so the live pages are unchanged.")
+if not pins:
+    sys.exit("No usable map pins came back from Omeka. Nothing was written, so the live pages are unchanged.")
+
 rows = []
 for it in items:
     iid = it["id"]
@@ -73,7 +81,7 @@ for it in items:
         ward=w, adaptation=adapt, space_type=text(it, E["space"]), neighborhood=text(it, E["neighborhood"]),
         producer_subsystem=text(it, E["subject"]), omeka_identifier=text(it, E["identifier"])))
 
-with open("kepler_adaptations.csv", "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(OUT_DIR, "kepler_adaptations.csv"), "w", newline="", encoding="utf-8") as f:
     wr = csv.DictWriter(f, fieldnames=list(rows[0].keys())); wr.writeheader(); wr.writerows(rows)
 
 nr = lambda v: v or "Not recorded"
@@ -86,7 +94,7 @@ mapdata = [dict(item_id=r["item_id"], omeka_identifier=r["omeka_identifier"], ti
 
 for tpl, out, data in (("chart_template.html", "adaptations-explorer.html", chart),
                        ("map_template.html", "adaptations-over-time-map.html", mapdata)):
-    html = open(tpl, encoding="utf-8").read().replace("__DATA__", json.dumps(data, separators=(",", ":")))
-    open(out, "w", encoding="utf-8").write(html)
+    html = open(os.path.join(HERE, tpl), encoding="utf-8").read().replace("__DATA__", json.dumps(data, separators=(",", ":")))
+    open(os.path.join(OUT_DIR, out), "w", encoding="utf-8").write(html)
 
 print(f"Done. {len(rows)} items, {len(mapdata)} on the map, {sum(1 for r in rows if r['ward'])} with a ward.")
