@@ -21,6 +21,7 @@ OUT_DIR = os.environ.get("OUT_DIR", HERE)          # where the finished files ar
 # Element IDs on your site
 E = dict(title=50, date=40, identifier=43, adaptation=52, neighborhood=53, space=54, subject=55, ward=56)
 PER = 50
+DATE_FALLBACK = True   # if an item has no readable Date, use the day it was added to Omeka
 BLANK_WARD = "No ward (digital or outside DC)"
 
 def get_all(path):
@@ -69,10 +70,16 @@ if not items:
 if not pins:
     sys.exit("No usable map pins came back from Omeka. Nothing was written, so the live pages are unchanged.")
 
+fallback_used, bad_dates = [], []
 rows = []
 for it in items:
     iid = it["id"]
-    d = parse_date(text(it, E["date"]))
+    raw_date = text(it, E["date"])
+    d = parse_date(raw_date)
+    if not d and DATE_FALLBACK:
+        d = parse_date(it.get("added", ""))
+        if d: fallback_used.append(it["id"])
+    if not d and iid in pins: bad_dates.append((iid, raw_date))
     w = text(it, E["ward"])
     adapt = re.sub(r"\s*\(.*\)\s*$", "", text(it, E["adaptation"]))
     lat, lon = pins.get(iid, (None, None))
@@ -97,4 +104,6 @@ for tpl, out, data in (("chart_template.html", "adaptations-explorer.html", char
     html = open(os.path.join(HERE, tpl), encoding="utf-8").read().replace("__DATA__", json.dumps(data, separators=(",", ":")))
     open(os.path.join(OUT_DIR, out), "w", encoding="utf-8").write(html)
 
+print(f"Items with a pin and no usable date: {len(bad_dates)}" + (f", e.g. {bad_dates[:5]}" if bad_dates else ""))
+print(f"Items dated by 'added to Omeka' because their Date was missing or unreadable: {len(fallback_used)}")
 print(f"Done. {len(rows)} items, {len(mapdata)} on the map, {sum(1 for r in rows if r['ward'])} with a ward.")
