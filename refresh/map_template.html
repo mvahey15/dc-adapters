@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adaptations Over Time</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--line:#e6e5e1;--field:#f3f2ef}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--line:#333330;--field:#242423}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+h1{font-size:1.05rem;margin:0 8px 0 0}
+select,button{font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+button{cursor:pointer;min-width:74px}
+.slider{display:flex;align-items:center;gap:10px;flex:1 1 300px;min-width:0}
+input[type=range]{flex:1;min-width:0}
+#when{font-variant-numeric:tabular-nums;font-weight:600;min-width:7.5em}
+#count{font-variant-numeric:tabular-nums;font-size:1.15rem;font-weight:600}
+#map{flex:1;min-height:320px}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 16px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink2)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+:focus-visible{outline:2px solid #2a78d6;outline-offset:2px}
+</style></head><body>
+<div class="bar">
+  <h1>Documented items over time</h1>
+</div>
+<div class="bar">
+  <button id="play" aria-label="Play or pause the timeline">Play</button>
+  <div class="slider"><input type="range" id="t" min="0" max="0" value="0" aria-label="Month"><span id="when"></span></div>
+  <span id="count" aria-live="polite"></span>
+</div>
+<div id="map"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+/* Data: items with a map pin and a date. Regenerate this block when your data changes. */
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const months = [...new Set(DATA.map(d => d.date.slice(0,7)))].sort();
+// fill gaps so the slider moves one calendar month at a time
+const allMonths = []; { let [y,m] = months[0].split("-").map(Number); const [ey,em] = months.at(-1).split("-").map(Number);
+  while (y < ey || (y === ey && m <= em)) { allMonths.push(`${y}-${String(m).padStart(2,"0")}`); if (++m > 12) { m = 1; y++; } } }
+const MN = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const label = ym => { const [y,m] = ym.split("-"); return `${MN[+m-1]} ${y}`; };
+const map = L.map("map").setView([38.9072,-77.0369], 12);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "&copy; OpenStreetMap contributors" }).addTo(map);
+const layer = L.layerGroup().addTo(map);
+const SITE = "https://dcadapters.omeka.net";
+const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+// Direct link when the Omeka item number is known; otherwise an exact search on the item's Identifier field.
+const itemUrl = d => d.item_id ? `${SITE}/items/show/${d.item_id}`
+  : `${SITE}/items/browse?advanced%5B0%5D%5Belement_id%5D=43&advanced%5B0%5D%5Btype%5D=is+exactly&advanced%5B0%5D%5Bterms%5D=${encodeURIComponent(d.omeka_identifier)}`;
+const popup = d => `<b>${esc(d.title)}</b><br>${esc(d.date)}${d.neighborhood ? "<br>" + esc(d.neighborhood) : ""}<br><a href="${itemUrl(d)}" target="_blank" rel="noopener">View item on Omeka &rarr;</a>`;
+const markers = DATA.map(d => ({ ym: d.date.slice(0,7),
+  m: L.circleMarker([d.latitude, d.longitude], { radius: 6, weight: 1.5, color: "#fff", fillColor: "#2a78d6", fillOpacity: .85 })
+    .bindPopup(popup(d)) }));
+function draw() {
+  const ym = allMonths[+$("t").value];
+  layer.clearLayers(); let n = 0;
+  markers.forEach(o => { if (o.ym <= ym) { layer.addLayer(o.m); n++; } });
+  $("when").textContent = label(ym);
+  $("count").textContent = `${n.toLocaleString()} documented item${n === 1 ? "" : "s"}`;
+}
+$("t").max = allMonths.length - 1; $("t").value = allMonths.length - 1;
+$("t").addEventListener("input", draw);
+let timer = null;
+$("play").addEventListener("click", () => {
+  if (timer) { clearInterval(timer); timer = null; $("play").textContent = "Play"; return; }
+  if (+$("t").value >= +$("t").max) $("t").value = 0;
+  $("play").textContent = "Pause";
+  timer = setInterval(() => { const t = $("t"); if (+t.value >= +t.max) { clearInterval(timer); timer = null; $("play").textContent = "Play"; return; } t.value = +t.value + 1; draw(); }, 250);
+});
+draw();
+</script></body></html>
